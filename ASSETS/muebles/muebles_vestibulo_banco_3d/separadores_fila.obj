@@ -1,0 +1,509 @@
+# separadores_fila low poly - quads
+# Y = arriba, frente = Z positivo, escala aproximada 1 unidad = 1 metro
+mtllib separadores_fila.mtl
+
+v -1.31500 0.00000 0.11500
+v -1.08500 0.00000 0.11500
+v -1.08500 0.06000 0.11500
+v -1.31500 0.06000 0.11500
+v -1.31500 0.00000 -0.11500
+v -1.08500 0.00000 -0.11500
+v -1.08500 0.06000 -0.11500
+v -1.31500 0.06000 -0.11500
+v -1.24500 0.06000 0.04500
+v -1.15500 0.06000 0.04500
+v -1.15500 1.00000 0.04500
+v -1.24500 1.00000 0.04500
+v -1.24500 0.06000 -0.04500
+v -1.15500 0.06000 -0.04500
+v -1.15500 1.00000 -0.04500
+v -1.24500 1.00000 -0.04500
+v -1.27500 0.93000 0.07500
+v -1.12500 0.93000 0.07500
+v -1.12500 1.05000 0.07500
+v -1.27500 1.05000 0.07500
+v -1.27500 0.93000 -0.07500
+v -1.12500 0.93000 -0.07500
+v -1.12500 1.05000 -0.07500
+v -1.27500 1.05000 -0.07500
+v -1.20667 0.85332 0.01800
+v -1.19333 0.90668 0.01800
+v -0.99333 0.85668 0.01800
+v -1.00667 0.80332 0.01800
+v -1.20667 0.85332 -0.01800
+v -1.19333 0.90668 -0.01800
+v -0.99333 0.85668 -0.01800
+v -1.00667 0.80332 -0.01800
+v -1.00274 0.80264 0.01800
+v -0.99726 0.85736 0.01800
+v -0.79726 0.83736 0.01800
+v -0.80274 0.78264 0.01800
+v -1.00274 0.80264 -0.01800
+v -0.99726 0.85736 -0.01800
+v -0.79726 0.83736 -0.01800
+v -0.80274 0.78264 -0.01800
+v -0.79726 0.78264 0.01800
+v -0.80274 0.83736 0.01800
+v -0.60274 0.85736 0.01800
+v -0.59726 0.80264 0.01800
+v -0.79726 0.78264 -0.01800
+v -0.80274 0.83736 -0.01800
+v -0.60274 0.85736 -0.01800
+v -0.59726 0.80264 -0.01800
+v -0.59333 0.80332 0.01800
+v -0.60667 0.85668 0.01800
+v -0.40667 0.90668 0.01800
+v -0.39333 0.85332 0.01800
+v -0.59333 0.80332 -0.01800
+v -0.60667 0.85668 -0.01800
+v -0.40667 0.90668 -0.01800
+v -0.39333 0.85332 -0.01800
+v -0.51500 0.00000 0.11500
+v -0.28500 0.00000 0.11500
+v -0.28500 0.06000 0.11500
+v -0.51500 0.06000 0.11500
+v -0.51500 0.00000 -0.11500
+v -0.28500 0.00000 -0.11500
+v -0.28500 0.06000 -0.11500
+v -0.51500 0.06000 -0.11500
+v -0.44500 0.06000 0.04500
+v -0.35500 0.06000 0.04500
+v -0.35500 1.00000 0.04500
+v -0.44500 1.00000 0.04500
+v -0.44500 0.06000 -0.04500
+v -0.35500 0.06000 -0.04500
+v -0.35500 1.00000 -0.04500
+v -0.44500 1.00000 -0.04500
+v -0.47500 0.93000 0.07500
+v -0.32500 0.93000 0.07500
+v -0.32500 1.05000 0.07500
+v -0.47500 1.05000 0.07500
+v -0.47500 0.93000 -0.07500
+v -0.32500 0.93000 -0.07500
+v -0.32500 1.05000 -0.07500
+v -0.47500 1.05000 -0.07500
+v -0.40667 0.85332 0.01800
+v -0.39333 0.90668 0.01800
+v -0.19333 0.85668 0.01800
+v -0.20667 0.80332 0.01800
+v -0.40667 0.85332 -0.01800
+v -0.39333 0.90668 -0.01800
+v -0.19333 0.85668 -0.01800
+v -0.20667 0.80332 -0.01800
+v -0.20274 0.80264 0.01800
+v -0.19726 0.85736 0.01800
+v 0.00274 0.83736 0.01800
+v -0.00274 0.78264 0.01800
+v -0.20274 0.80264 -0.01800
+v -0.19726 0.85736 -0.01800
+v 0.00274 0.83736 -0.01800
+v -0.00274 0.78264 -0.01800
+v 0.00274 0.78264 0.01800
+v -0.00274 0.83736 0.01800
+v 0.19726 0.85736 0.01800
+v 0.20274 0.80264 0.01800
+v 0.00274 0.78264 -0.01800
+v -0.00274 0.83736 -0.01800
+v 0.19726 0.85736 -0.01800
+v 0.20274 0.80264 -0.01800
+v 0.20667 0.80332 0.01800
+v 0.19333 0.85668 0.01800
+v 0.39333 0.90668 0.01800
+v 0.40667 0.85332 0.01800
+v 0.20667 0.80332 -0.01800
+v 0.19333 0.85668 -0.01800
+v 0.39333 0.90668 -0.01800
+v 0.40667 0.85332 -0.01800
+v 0.28500 0.00000 0.11500
+v 0.51500 0.00000 0.11500
+v 0.51500 0.06000 0.11500
+v 0.28500 0.06000 0.11500
+v 0.28500 0.00000 -0.11500
+v 0.51500 0.00000 -0.11500
+v 0.51500 0.06000 -0.11500
+v 0.28500 0.06000 -0.11500
+v 0.35500 0.06000 0.04500
+v 0.44500 0.06000 0.04500
+v 0.44500 1.00000 0.04500
+v 0.35500 1.00000 0.04500
+v 0.35500 0.06000 -0.04500
+v 0.44500 0.06000 -0.04500
+v 0.44500 1.00000 -0.04500
+v 0.35500 1.00000 -0.04500
+v 0.32500 0.93000 0.07500
+v 0.47500 0.93000 0.07500
+v 0.47500 1.05000 0.07500
+v 0.32500 1.05000 0.07500
+v 0.32500 0.93000 -0.07500
+v 0.47500 0.93000 -0.07500
+v 0.47500 1.05000 -0.07500
+v 0.32500 1.05000 -0.07500
+v 0.39333 0.85332 0.01800
+v 0.40667 0.90668 0.01800
+v 0.60667 0.85668 0.01800
+v 0.59333 0.80332 0.01800
+v 0.39333 0.85332 -0.01800
+v 0.40667 0.90668 -0.01800
+v 0.60667 0.85668 -0.01800
+v 0.59333 0.80332 -0.01800
+v 0.59726 0.80264 0.01800
+v 0.60274 0.85736 0.01800
+v 0.80274 0.83736 0.01800
+v 0.79726 0.78264 0.01800
+v 0.59726 0.80264 -0.01800
+v 0.60274 0.85736 -0.01800
+v 0.80274 0.83736 -0.01800
+v 0.79726 0.78264 -0.01800
+v 0.80274 0.78264 0.01800
+v 0.79726 0.83736 0.01800
+v 0.99726 0.85736 0.01800
+v 1.00274 0.80264 0.01800
+v 0.80274 0.78264 -0.01800
+v 0.79726 0.83736 -0.01800
+v 0.99726 0.85736 -0.01800
+v 1.00274 0.80264 -0.01800
+v 1.00667 0.80332 0.01800
+v 0.99333 0.85668 0.01800
+v 1.19333 0.90668 0.01800
+v 1.20667 0.85332 0.01800
+v 1.00667 0.80332 -0.01800
+v 0.99333 0.85668 -0.01800
+v 1.19333 0.90668 -0.01800
+v 1.20667 0.85332 -0.01800
+v 1.08500 0.00000 0.11500
+v 1.31500 0.00000 0.11500
+v 1.31500 0.06000 0.11500
+v 1.08500 0.06000 0.11500
+v 1.08500 0.00000 -0.11500
+v 1.31500 0.00000 -0.11500
+v 1.31500 0.06000 -0.11500
+v 1.08500 0.06000 -0.11500
+v 1.15500 0.06000 0.04500
+v 1.24500 0.06000 0.04500
+v 1.24500 1.00000 0.04500
+v 1.15500 1.00000 0.04500
+v 1.15500 0.06000 -0.04500
+v 1.24500 0.06000 -0.04500
+v 1.24500 1.00000 -0.04500
+v 1.15500 1.00000 -0.04500
+v 1.12500 0.93000 0.07500
+v 1.27500 0.93000 0.07500
+v 1.27500 1.05000 0.07500
+v 1.12500 1.05000 0.07500
+v 1.12500 0.93000 -0.07500
+v 1.27500 0.93000 -0.07500
+v 1.27500 1.05000 -0.07500
+v 1.12500 1.05000 -0.07500
+
+g base_poste
+usemtl carbon
+f 1 2 3 4
+usemtl carbon
+f 6 5 8 7
+usemtl carbon
+f 5 1 4 8
+usemtl carbon
+f 2 6 7 3
+usemtl carbon
+f 4 3 7 8
+usemtl carbon
+f 5 6 2 1
+g poste
+usemtl metal_gris
+f 9 10 11 12
+usemtl metal_gris
+f 14 13 16 15
+usemtl metal_gris
+f 13 9 12 16
+usemtl metal_gris
+f 10 14 15 11
+usemtl metal_gris
+f 12 11 15 16
+usemtl metal_gris
+f 13 14 10 9
+g capuchon
+usemtl metal_oscuro
+f 17 18 19 20
+usemtl metal_oscuro
+f 22 21 24 23
+usemtl metal_oscuro
+f 21 17 20 24
+usemtl metal_oscuro
+f 18 22 23 19
+usemtl metal_oscuro
+f 20 19 23 24
+usemtl metal_oscuro
+f 21 22 18 17
+g cinta_tramo_1
+usemtl azul_banco
+f 25 26 27 28
+usemtl azul_banco
+f 30 29 32 31
+usemtl azul_banco
+f 29 25 28 32
+usemtl azul_banco
+f 26 30 31 27
+usemtl azul_banco
+f 28 27 31 32
+usemtl azul_banco
+f 29 30 26 25
+g cinta_tramo_2
+usemtl azul_banco
+f 33 34 35 36
+usemtl azul_banco
+f 38 37 40 39
+usemtl azul_banco
+f 37 33 36 40
+usemtl azul_banco
+f 34 38 39 35
+usemtl azul_banco
+f 36 35 39 40
+usemtl azul_banco
+f 37 38 34 33
+g cinta_tramo_3
+usemtl azul_banco
+f 41 42 43 44
+usemtl azul_banco
+f 46 45 48 47
+usemtl azul_banco
+f 45 41 44 48
+usemtl azul_banco
+f 42 46 47 43
+usemtl azul_banco
+f 44 43 47 48
+usemtl azul_banco
+f 45 46 42 41
+g cinta_tramo_4
+usemtl azul_banco
+f 49 50 51 52
+usemtl azul_banco
+f 54 53 56 55
+usemtl azul_banco
+f 53 49 52 56
+usemtl azul_banco
+f 50 54 55 51
+usemtl azul_banco
+f 52 51 55 56
+usemtl azul_banco
+f 53 54 50 49
+g base_poste
+usemtl carbon
+f 57 58 59 60
+usemtl carbon
+f 62 61 64 63
+usemtl carbon
+f 61 57 60 64
+usemtl carbon
+f 58 62 63 59
+usemtl carbon
+f 60 59 63 64
+usemtl carbon
+f 61 62 58 57
+g poste
+usemtl metal_gris
+f 65 66 67 68
+usemtl metal_gris
+f 70 69 72 71
+usemtl metal_gris
+f 69 65 68 72
+usemtl metal_gris
+f 66 70 71 67
+usemtl metal_gris
+f 68 67 71 72
+usemtl metal_gris
+f 69 70 66 65
+g capuchon
+usemtl metal_oscuro
+f 73 74 75 76
+usemtl metal_oscuro
+f 78 77 80 79
+usemtl metal_oscuro
+f 77 73 76 80
+usemtl metal_oscuro
+f 74 78 79 75
+usemtl metal_oscuro
+f 76 75 79 80
+usemtl metal_oscuro
+f 77 78 74 73
+g cinta_tramo_1
+usemtl azul_banco
+f 81 82 83 84
+usemtl azul_banco
+f 86 85 88 87
+usemtl azul_banco
+f 85 81 84 88
+usemtl azul_banco
+f 82 86 87 83
+usemtl azul_banco
+f 84 83 87 88
+usemtl azul_banco
+f 85 86 82 81
+g cinta_tramo_2
+usemtl azul_banco
+f 89 90 91 92
+usemtl azul_banco
+f 94 93 96 95
+usemtl azul_banco
+f 93 89 92 96
+usemtl azul_banco
+f 90 94 95 91
+usemtl azul_banco
+f 92 91 95 96
+usemtl azul_banco
+f 93 94 90 89
+g cinta_tramo_3
+usemtl azul_banco
+f 97 98 99 100
+usemtl azul_banco
+f 102 101 104 103
+usemtl azul_banco
+f 101 97 100 104
+usemtl azul_banco
+f 98 102 103 99
+usemtl azul_banco
+f 100 99 103 104
+usemtl azul_banco
+f 101 102 98 97
+g cinta_tramo_4
+usemtl azul_banco
+f 105 106 107 108
+usemtl azul_banco
+f 110 109 112 111
+usemtl azul_banco
+f 109 105 108 112
+usemtl azul_banco
+f 106 110 111 107
+usemtl azul_banco
+f 108 107 111 112
+usemtl azul_banco
+f 109 110 106 105
+g base_poste
+usemtl carbon
+f 113 114 115 116
+usemtl carbon
+f 118 117 120 119
+usemtl carbon
+f 117 113 116 120
+usemtl carbon
+f 114 118 119 115
+usemtl carbon
+f 116 115 119 120
+usemtl carbon
+f 117 118 114 113
+g poste
+usemtl metal_gris
+f 121 122 123 124
+usemtl metal_gris
+f 126 125 128 127
+usemtl metal_gris
+f 125 121 124 128
+usemtl metal_gris
+f 122 126 127 123
+usemtl metal_gris
+f 124 123 127 128
+usemtl metal_gris
+f 125 126 122 121
+g capuchon
+usemtl metal_oscuro
+f 129 130 131 132
+usemtl metal_oscuro
+f 134 133 136 135
+usemtl metal_oscuro
+f 133 129 132 136
+usemtl metal_oscuro
+f 130 134 135 131
+usemtl metal_oscuro
+f 132 131 135 136
+usemtl metal_oscuro
+f 133 134 130 129
+g cinta_tramo_1
+usemtl azul_banco
+f 137 138 139 140
+usemtl azul_banco
+f 142 141 144 143
+usemtl azul_banco
+f 141 137 140 144
+usemtl azul_banco
+f 138 142 143 139
+usemtl azul_banco
+f 140 139 143 144
+usemtl azul_banco
+f 141 142 138 137
+g cinta_tramo_2
+usemtl azul_banco
+f 145 146 147 148
+usemtl azul_banco
+f 150 149 152 151
+usemtl azul_banco
+f 149 145 148 152
+usemtl azul_banco
+f 146 150 151 147
+usemtl azul_banco
+f 148 147 151 152
+usemtl azul_banco
+f 149 150 146 145
+g cinta_tramo_3
+usemtl azul_banco
+f 153 154 155 156
+usemtl azul_banco
+f 158 157 160 159
+usemtl azul_banco
+f 157 153 156 160
+usemtl azul_banco
+f 154 158 159 155
+usemtl azul_banco
+f 156 155 159 160
+usemtl azul_banco
+f 157 158 154 153
+g cinta_tramo_4
+usemtl azul_banco
+f 161 162 163 164
+usemtl azul_banco
+f 166 165 168 167
+usemtl azul_banco
+f 165 161 164 168
+usemtl azul_banco
+f 162 166 167 163
+usemtl azul_banco
+f 164 163 167 168
+usemtl azul_banco
+f 165 166 162 161
+g base_poste
+usemtl carbon
+f 169 170 171 172
+usemtl carbon
+f 174 173 176 175
+usemtl carbon
+f 173 169 172 176
+usemtl carbon
+f 170 174 175 171
+usemtl carbon
+f 172 171 175 176
+usemtl carbon
+f 173 174 170 169
+g poste
+usemtl metal_gris
+f 177 178 179 180
+usemtl metal_gris
+f 182 181 184 183
+usemtl metal_gris
+f 181 177 180 184
+usemtl metal_gris
+f 178 182 183 179
+usemtl metal_gris
+f 180 179 183 184
+usemtl metal_gris
+f 181 182 178 177
+g capuchon
+usemtl metal_oscuro
+f 185 186 187 188
+usemtl metal_oscuro
+f 190 189 192 191
+usemtl metal_oscuro
+f 189 185 188 192
+usemtl metal_oscuro
+f 186 190 191 187
+usemtl metal_oscuro
+f 188 187 191 192
+usemtl metal_oscuro
+f 189 190 186 185

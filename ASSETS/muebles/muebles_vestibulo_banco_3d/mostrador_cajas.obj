@@ -1,0 +1,587 @@
+# mostrador_cajas low poly - quads
+# Y = arriba, frente = Z positivo, escala aproximada 1 unidad = 1 metro
+mtllib mostrador_cajas.mtl
+
+v -1.90000 0.00000 0.37000
+v 1.90000 0.00000 0.37000
+v 1.90000 1.07000 0.37000
+v -1.90000 1.07000 0.37000
+v -1.90000 0.00000 -0.35000
+v 1.90000 0.00000 -0.35000
+v 1.90000 1.07000 -0.35000
+v -1.90000 1.07000 -0.35000
+v -2.03000 1.06000 0.49000
+v 2.03000 1.06000 0.49000
+v 2.03000 1.17000 0.49000
+v -2.03000 1.17000 0.49000
+v -2.03000 1.06000 -0.49000
+v 2.03000 1.06000 -0.49000
+v 2.03000 1.17000 -0.49000
+v -2.03000 1.17000 -0.49000
+v -1.93000 0.00000 0.40000
+v 1.93000 0.00000 0.40000
+v 1.93000 0.10000 0.40000
+v -1.93000 0.10000 0.40000
+v -1.93000 0.00000 0.37800
+v 1.93000 0.00000 0.37800
+v 1.93000 0.10000 0.37800
+v -1.93000 0.10000 0.37800
+v -1.40200 1.26600 -0.15600
+v -1.09800 1.26600 -0.15600
+v -1.09800 1.46600 -0.15600
+v -1.40200 1.46600 -0.15600
+v -1.40200 1.26600 -0.19600
+v -1.09800 1.26600 -0.19600
+v -1.09800 1.46600 -0.19600
+v -1.40200 1.46600 -0.19600
+v -1.38200 1.28600 -0.15040
+v -1.11800 1.28600 -0.15040
+v -1.11800 1.44600 -0.15040
+v -1.38200 1.44600 -0.15040
+v -1.38200 1.28600 -0.15520
+v -1.11800 1.28600 -0.15520
+v -1.11800 1.44600 -0.15520
+v -1.38200 1.44600 -0.15520
+v -1.26440 1.19800 -0.16800
+v -1.23560 1.19800 -0.16800
+v -1.23560 1.26600 -0.16800
+v -1.26440 1.26600 -0.16800
+v -1.26440 1.19800 -0.19200
+v -1.23560 1.19800 -0.19200
+v -1.23560 1.26600 -0.19200
+v -1.26440 1.26600 -0.19200
+v -1.34600 1.18040 -0.12400
+v -1.15400 1.18040 -0.12400
+v -1.15400 1.20200 -0.12400
+v -1.34600 1.20200 -0.12400
+v -1.34600 1.18040 -0.23600
+v -1.15400 1.18040 -0.23600
+v -1.15400 1.20200 -0.23600
+v -1.34600 1.20200 -0.23600
+v -1.47000 1.18000 0.39000
+v -1.03000 1.18000 0.39000
+v -1.03000 1.21000 0.39000
+v -1.47000 1.21000 0.39000
+v -1.47000 1.18000 0.16000
+v -1.03000 1.18000 0.16000
+v -1.03000 1.21000 0.16000
+v -1.47000 1.21000 0.16000
+v -0.15200 1.26600 -0.15600
+v 0.15200 1.26600 -0.15600
+v 0.15200 1.46600 -0.15600
+v -0.15200 1.46600 -0.15600
+v -0.15200 1.26600 -0.19600
+v 0.15200 1.26600 -0.19600
+v 0.15200 1.46600 -0.19600
+v -0.15200 1.46600 -0.19600
+v -0.13200 1.28600 -0.15040
+v 0.13200 1.28600 -0.15040
+v 0.13200 1.44600 -0.15040
+v -0.13200 1.44600 -0.15040
+v -0.13200 1.28600 -0.15520
+v 0.13200 1.28600 -0.15520
+v 0.13200 1.44600 -0.15520
+v -0.13200 1.44600 -0.15520
+v -0.01440 1.19800 -0.16800
+v 0.01440 1.19800 -0.16800
+v 0.01440 1.26600 -0.16800
+v -0.01440 1.26600 -0.16800
+v -0.01440 1.19800 -0.19200
+v 0.01440 1.19800 -0.19200
+v 0.01440 1.26600 -0.19200
+v -0.01440 1.26600 -0.19200
+v -0.09600 1.18040 -0.12400
+v 0.09600 1.18040 -0.12400
+v 0.09600 1.20200 -0.12400
+v -0.09600 1.20200 -0.12400
+v -0.09600 1.18040 -0.23600
+v 0.09600 1.18040 -0.23600
+v 0.09600 1.20200 -0.23600
+v -0.09600 1.20200 -0.23600
+v -0.22000 1.18000 0.39000
+v 0.22000 1.18000 0.39000
+v 0.22000 1.21000 0.39000
+v -0.22000 1.21000 0.39000
+v -0.22000 1.18000 0.16000
+v 0.22000 1.18000 0.16000
+v 0.22000 1.21000 0.16000
+v -0.22000 1.21000 0.16000
+v 1.09800 1.26600 -0.15600
+v 1.40200 1.26600 -0.15600
+v 1.40200 1.46600 -0.15600
+v 1.09800 1.46600 -0.15600
+v 1.09800 1.26600 -0.19600
+v 1.40200 1.26600 -0.19600
+v 1.40200 1.46600 -0.19600
+v 1.09800 1.46600 -0.19600
+v 1.11800 1.28600 -0.15040
+v 1.38200 1.28600 -0.15040
+v 1.38200 1.44600 -0.15040
+v 1.11800 1.44600 -0.15040
+v 1.11800 1.28600 -0.15520
+v 1.38200 1.28600 -0.15520
+v 1.38200 1.44600 -0.15520
+v 1.11800 1.44600 -0.15520
+v 1.23560 1.19800 -0.16800
+v 1.26440 1.19800 -0.16800
+v 1.26440 1.26600 -0.16800
+v 1.23560 1.26600 -0.16800
+v 1.23560 1.19800 -0.19200
+v 1.26440 1.19800 -0.19200
+v 1.26440 1.26600 -0.19200
+v 1.23560 1.26600 -0.19200
+v 1.15400 1.18040 -0.12400
+v 1.34600 1.18040 -0.12400
+v 1.34600 1.20200 -0.12400
+v 1.15400 1.20200 -0.12400
+v 1.15400 1.18040 -0.23600
+v 1.34600 1.18040 -0.23600
+v 1.34600 1.20200 -0.23600
+v 1.15400 1.20200 -0.23600
+v 1.03000 1.18000 0.39000
+v 1.47000 1.18000 0.39000
+v 1.47000 1.21000 0.39000
+v 1.03000 1.21000 0.39000
+v 1.03000 1.18000 0.16000
+v 1.47000 1.18000 0.16000
+v 1.47000 1.21000 0.16000
+v 1.03000 1.21000 0.16000
+v -1.94500 1.17000 0.16000
+v -1.85500 1.17000 0.16000
+v -1.85500 2.04000 0.16000
+v -1.94500 2.04000 0.16000
+v -1.94500 1.17000 -0.32000
+v -1.85500 1.17000 -0.32000
+v -1.85500 2.04000 -0.32000
+v -1.94500 2.04000 -0.32000
+v -0.69500 1.17000 0.16000
+v -0.60500 1.17000 0.16000
+v -0.60500 2.04000 0.16000
+v -0.69500 2.04000 0.16000
+v -0.69500 1.17000 -0.32000
+v -0.60500 1.17000 -0.32000
+v -0.60500 2.04000 -0.32000
+v -0.69500 2.04000 -0.32000
+v 0.60500 1.17000 0.16000
+v 0.69500 1.17000 0.16000
+v 0.69500 2.04000 0.16000
+v 0.60500 2.04000 0.16000
+v 0.60500 1.17000 -0.32000
+v 0.69500 1.17000 -0.32000
+v 0.69500 2.04000 -0.32000
+v 0.60500 2.04000 -0.32000
+v 1.85500 1.17000 0.16000
+v 1.94500 1.17000 0.16000
+v 1.94500 2.04000 0.16000
+v 1.85500 2.04000 0.16000
+v 1.85500 1.17000 -0.32000
+v 1.94500 1.17000 -0.32000
+v 1.94500 2.04000 -0.32000
+v 1.85500 2.04000 -0.32000
+v -2.00000 2.01000 0.28000
+v 2.00000 2.01000 0.28000
+v 2.00000 2.37000 0.28000
+v -2.00000 2.37000 0.28000
+v -2.00000 2.01000 -0.34000
+v 2.00000 2.01000 -0.34000
+v 2.00000 2.37000 -0.34000
+v -2.00000 2.37000 -0.34000
+v -1.88000 2.22000 0.30800
+v 1.88000 2.22000 0.30800
+v 1.88000 2.25000 0.30800
+v -1.88000 2.25000 0.30800
+v -1.88000 2.22000 0.28500
+v 1.88000 2.22000 0.28500
+v 1.88000 2.25000 0.28500
+v -1.88000 2.25000 0.28500
+v -1.94500 0.09000 0.40800
+v -1.85500 0.09000 0.40800
+v -1.85500 1.05000 0.40800
+v -1.94500 1.05000 0.40800
+v -1.94500 0.09000 0.37800
+v -1.85500 0.09000 0.37800
+v -1.85500 1.05000 0.37800
+v -1.94500 1.05000 0.37800
+v -0.69500 0.09000 0.40800
+v -0.60500 0.09000 0.40800
+v -0.60500 1.05000 0.40800
+v -0.69500 1.05000 0.40800
+v -0.69500 0.09000 0.37800
+v -0.60500 0.09000 0.37800
+v -0.60500 1.05000 0.37800
+v -0.69500 1.05000 0.37800
+v 0.60500 0.09000 0.40800
+v 0.69500 0.09000 0.40800
+v 0.69500 1.05000 0.40800
+v 0.60500 1.05000 0.40800
+v 0.60500 0.09000 0.37800
+v 0.69500 0.09000 0.37800
+v 0.69500 1.05000 0.37800
+v 0.60500 1.05000 0.37800
+v 1.85500 0.09000 0.40800
+v 1.94500 0.09000 0.40800
+v 1.94500 1.05000 0.40800
+v 1.85500 1.05000 0.40800
+v 1.85500 0.09000 0.37800
+v 1.94500 0.09000 0.37800
+v 1.94500 1.05000 0.37800
+v 1.85500 1.05000 0.37800
+
+g frente
+usemtl metal_claro
+f 1 2 3 4
+usemtl metal_claro
+f 6 5 8 7
+usemtl metal_claro
+f 5 1 4 8
+usemtl metal_claro
+f 2 6 7 3
+usemtl metal_claro
+f 4 3 7 8
+usemtl metal_claro
+f 5 6 2 1
+g mostrador
+usemtl blanco
+f 9 10 11 12
+usemtl blanco
+f 14 13 16 15
+usemtl blanco
+f 13 9 12 16
+usemtl blanco
+f 10 14 15 11
+usemtl blanco
+f 12 11 15 16
+usemtl blanco
+f 13 14 10 9
+g zócalo
+usemtl metal_gris
+f 17 18 19 20
+usemtl metal_gris
+f 22 21 24 23
+usemtl metal_gris
+f 21 17 20 24
+usemtl metal_gris
+f 18 22 23 19
+usemtl metal_gris
+f 20 19 23 24
+usemtl metal_gris
+f 21 22 18 17
+g pc_-1.25_pantalla_marco
+usemtl carbon
+f 25 26 27 28
+usemtl carbon
+f 30 29 32 31
+usemtl carbon
+f 29 25 28 32
+usemtl carbon
+f 26 30 31 27
+usemtl carbon
+f 28 27 31 32
+usemtl carbon
+f 29 30 26 25
+g pc_-1.25_pantalla
+usemtl pantalla
+f 33 34 35 36
+usemtl pantalla
+f 38 37 40 39
+usemtl pantalla
+f 37 33 36 40
+usemtl pantalla
+f 34 38 39 35
+usemtl pantalla
+f 36 35 39 40
+usemtl pantalla
+f 37 38 34 33
+g pc_-1.25_pedestal
+usemtl metal_oscuro
+f 41 42 43 44
+usemtl metal_oscuro
+f 46 45 48 47
+usemtl metal_oscuro
+f 45 41 44 48
+usemtl metal_oscuro
+f 42 46 47 43
+usemtl metal_oscuro
+f 44 43 47 48
+usemtl metal_oscuro
+f 45 46 42 41
+g pc_-1.25_base
+usemtl metal_oscuro
+f 49 50 51 52
+usemtl metal_oscuro
+f 54 53 56 55
+usemtl metal_oscuro
+f 53 49 52 56
+usemtl metal_oscuro
+f 50 54 55 51
+usemtl metal_oscuro
+f 52 51 55 56
+usemtl metal_oscuro
+f 53 54 50 49
+g bandeja_clientes
+usemtl metal_gris
+f 57 58 59 60
+usemtl metal_gris
+f 62 61 64 63
+usemtl metal_gris
+f 61 57 60 64
+usemtl metal_gris
+f 58 62 63 59
+usemtl metal_gris
+f 60 59 63 64
+usemtl metal_gris
+f 61 62 58 57
+g pc_0_pantalla_marco
+usemtl carbon
+f 65 66 67 68
+usemtl carbon
+f 70 69 72 71
+usemtl carbon
+f 69 65 68 72
+usemtl carbon
+f 66 70 71 67
+usemtl carbon
+f 68 67 71 72
+usemtl carbon
+f 69 70 66 65
+g pc_0_pantalla
+usemtl pantalla
+f 73 74 75 76
+usemtl pantalla
+f 78 77 80 79
+usemtl pantalla
+f 77 73 76 80
+usemtl pantalla
+f 74 78 79 75
+usemtl pantalla
+f 76 75 79 80
+usemtl pantalla
+f 77 78 74 73
+g pc_0_pedestal
+usemtl metal_oscuro
+f 81 82 83 84
+usemtl metal_oscuro
+f 86 85 88 87
+usemtl metal_oscuro
+f 85 81 84 88
+usemtl metal_oscuro
+f 82 86 87 83
+usemtl metal_oscuro
+f 84 83 87 88
+usemtl metal_oscuro
+f 85 86 82 81
+g pc_0_base
+usemtl metal_oscuro
+f 89 90 91 92
+usemtl metal_oscuro
+f 94 93 96 95
+usemtl metal_oscuro
+f 93 89 92 96
+usemtl metal_oscuro
+f 90 94 95 91
+usemtl metal_oscuro
+f 92 91 95 96
+usemtl metal_oscuro
+f 93 94 90 89
+g bandeja_clientes
+usemtl metal_gris
+f 97 98 99 100
+usemtl metal_gris
+f 102 101 104 103
+usemtl metal_gris
+f 101 97 100 104
+usemtl metal_gris
+f 98 102 103 99
+usemtl metal_gris
+f 100 99 103 104
+usemtl metal_gris
+f 101 102 98 97
+g pc_1.25_pantalla_marco
+usemtl carbon
+f 105 106 107 108
+usemtl carbon
+f 110 109 112 111
+usemtl carbon
+f 109 105 108 112
+usemtl carbon
+f 106 110 111 107
+usemtl carbon
+f 108 107 111 112
+usemtl carbon
+f 109 110 106 105
+g pc_1.25_pantalla
+usemtl pantalla
+f 113 114 115 116
+usemtl pantalla
+f 118 117 120 119
+usemtl pantalla
+f 117 113 116 120
+usemtl pantalla
+f 114 118 119 115
+usemtl pantalla
+f 116 115 119 120
+usemtl pantalla
+f 117 118 114 113
+g pc_1.25_pedestal
+usemtl metal_oscuro
+f 121 122 123 124
+usemtl metal_oscuro
+f 126 125 128 127
+usemtl metal_oscuro
+f 125 121 124 128
+usemtl metal_oscuro
+f 122 126 127 123
+usemtl metal_oscuro
+f 124 123 127 128
+usemtl metal_oscuro
+f 125 126 122 121
+g pc_1.25_base
+usemtl metal_oscuro
+f 129 130 131 132
+usemtl metal_oscuro
+f 134 133 136 135
+usemtl metal_oscuro
+f 133 129 132 136
+usemtl metal_oscuro
+f 130 134 135 131
+usemtl metal_oscuro
+f 132 131 135 136
+usemtl metal_oscuro
+f 133 134 130 129
+g bandeja_clientes
+usemtl metal_gris
+f 137 138 139 140
+usemtl metal_gris
+f 142 141 144 143
+usemtl metal_gris
+f 141 137 140 144
+usemtl metal_gris
+f 138 142 143 139
+usemtl metal_gris
+f 140 139 143 144
+usemtl metal_gris
+f 141 142 138 137
+g division
+usemtl metal_gris
+f 145 146 147 148
+usemtl metal_gris
+f 150 149 152 151
+usemtl metal_gris
+f 149 145 148 152
+usemtl metal_gris
+f 146 150 151 147
+usemtl metal_gris
+f 148 147 151 152
+usemtl metal_gris
+f 149 150 146 145
+usemtl metal_gris
+f 153 154 155 156
+usemtl metal_gris
+f 158 157 160 159
+usemtl metal_gris
+f 157 153 156 160
+usemtl metal_gris
+f 154 158 159 155
+usemtl metal_gris
+f 156 155 159 160
+usemtl metal_gris
+f 157 158 154 153
+usemtl metal_gris
+f 161 162 163 164
+usemtl metal_gris
+f 166 165 168 167
+usemtl metal_gris
+f 165 161 164 168
+usemtl metal_gris
+f 162 166 167 163
+usemtl metal_gris
+f 164 163 167 168
+usemtl metal_gris
+f 165 166 162 161
+usemtl metal_gris
+f 169 170 171 172
+usemtl metal_gris
+f 174 173 176 175
+usemtl metal_gris
+f 173 169 172 176
+usemtl metal_gris
+f 170 174 175 171
+usemtl metal_gris
+f 172 171 175 176
+usemtl metal_gris
+f 173 174 170 169
+g rotulo_superior
+usemtl blanco
+f 177 178 179 180
+usemtl blanco
+f 182 181 184 183
+usemtl blanco
+f 181 177 180 184
+usemtl blanco
+f 178 182 183 179
+usemtl blanco
+f 180 179 183 184
+usemtl blanco
+f 181 182 178 177
+g franja_marca
+usemtl azul_banco
+f 185 186 187 188
+usemtl azul_banco
+f 190 189 192 191
+usemtl azul_banco
+f 189 185 188 192
+usemtl azul_banco
+f 186 190 191 187
+usemtl azul_banco
+f 188 187 191 192
+usemtl azul_banco
+f 189 190 186 185
+g frente_molduras
+usemtl metal_gris
+f 193 194 195 196
+usemtl metal_gris
+f 198 197 200 199
+usemtl metal_gris
+f 197 193 196 200
+usemtl metal_gris
+f 194 198 199 195
+usemtl metal_gris
+f 196 195 199 200
+usemtl metal_gris
+f 197 198 194 193
+usemtl metal_gris
+f 201 202 203 204
+usemtl metal_gris
+f 206 205 208 207
+usemtl metal_gris
+f 205 201 204 208
+usemtl metal_gris
+f 202 206 207 203
+usemtl metal_gris
+f 204 203 207 208
+usemtl metal_gris
+f 205 206 202 201
+usemtl metal_gris
+f 209 210 211 212
+usemtl metal_gris
+f 214 213 216 215
+usemtl metal_gris
+f 213 209 212 216
+usemtl metal_gris
+f 210 214 215 211
+usemtl metal_gris
+f 212 211 215 216
+usemtl metal_gris
+f 213 214 210 209
+usemtl metal_gris
+f 217 218 219 220
+usemtl metal_gris
+f 222 221 224 223
+usemtl metal_gris
+f 221 217 220 224
+usemtl metal_gris
+f 218 222 223 219
+usemtl metal_gris
+f 220 219 223 224
+usemtl metal_gris
+f 221 222 218 217

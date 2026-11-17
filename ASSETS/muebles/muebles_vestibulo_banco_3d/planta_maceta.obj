@@ -1,0 +1,194 @@
+# planta_maceta low poly - quads
+# Y = arriba, frente = Z positivo, escala aproximada 1 unidad = 1 metro
+mtllib planta_maceta.mtl
+
+v -0.27000 0.00000 0.27000
+v 0.27000 0.00000 0.27000
+v 0.27000 0.48000 0.27000
+v -0.27000 0.48000 0.27000
+v -0.27000 0.00000 -0.27000
+v 0.27000 0.00000 -0.27000
+v 0.27000 0.48000 -0.27000
+v -0.27000 0.48000 -0.27000
+v -0.30000 0.45000 0.30000
+v 0.30000 0.45000 0.30000
+v 0.30000 0.55000 0.30000
+v -0.30000 0.55000 0.30000
+v -0.30000 0.45000 -0.30000
+v 0.30000 0.45000 -0.30000
+v 0.30000 0.55000 -0.30000
+v -0.30000 0.55000 -0.30000
+v -0.24500 0.55000 0.24500
+v 0.24500 0.55000 0.24500
+v 0.24500 0.56500 0.24500
+v -0.24500 0.56500 0.24500
+v -0.24500 0.55000 -0.24500
+v 0.24500 0.55000 -0.24500
+v 0.24500 0.56500 -0.24500
+v -0.24500 0.56500 -0.24500
+v -0.05500 0.55000 0.05500
+v 0.05500 0.55000 0.05500
+v 0.05500 1.42000 0.05500
+v -0.05500 1.42000 0.05500
+v -0.05500 0.55000 -0.05500
+v 0.05500 0.55000 -0.05500
+v 0.05500 1.42000 -0.05500
+v -0.05500 1.42000 -0.05500
+v -0.24000 1.27000 0.24000
+v 0.24000 1.27000 0.24000
+v 0.24000 1.65400 0.24000
+v -0.24000 1.65400 0.24000
+v -0.24000 1.27000 -0.24000
+v 0.24000 1.27000 -0.24000
+v 0.24000 1.65400 -0.24000
+v -0.24000 1.65400 -0.24000
+v -0.43000 1.12000 0.17000
+v -0.09000 1.12000 0.17000
+v -0.09000 1.39200 0.17000
+v -0.43000 1.39200 0.17000
+v -0.43000 1.12000 -0.17000
+v -0.09000 1.12000 -0.17000
+v -0.09000 1.39200 -0.17000
+v -0.43000 1.39200 -0.17000
+v 0.09000 1.11000 0.19000
+v 0.43000 1.11000 0.19000
+v 0.43000 1.38200 0.19000
+v 0.09000 1.38200 0.19000
+v 0.09000 1.11000 -0.15000
+v 0.43000 1.11000 -0.15000
+v 0.43000 1.38200 -0.15000
+v 0.09000 1.38200 -0.15000
+v -0.18000 1.57000 0.18000
+v 0.18000 1.57000 0.18000
+v 0.18000 1.85800 0.18000
+v -0.18000 1.85800 0.18000
+v -0.18000 1.57000 -0.18000
+v 0.18000 1.57000 -0.18000
+v 0.18000 1.85800 -0.18000
+v -0.18000 1.85800 -0.18000
+v -0.16000 1.12000 -0.07000
+v 0.16000 1.12000 -0.07000
+v 0.16000 1.37600 -0.07000
+v -0.16000 1.37600 -0.07000
+v -0.16000 1.12000 -0.39000
+v 0.16000 1.12000 -0.39000
+v 0.16000 1.37600 -0.39000
+v -0.16000 1.37600 -0.39000
+
+g base_maceta
+usemtl metal_gris
+f 1 2 3 4
+usemtl metal_gris
+f 6 5 8 7
+usemtl metal_gris
+f 5 1 4 8
+usemtl metal_gris
+f 2 6 7 3
+usemtl metal_gris
+f 4 3 7 8
+usemtl metal_gris
+f 5 6 2 1
+g borde_maceta
+usemtl metal_claro
+f 9 10 11 12
+usemtl metal_claro
+f 14 13 16 15
+usemtl metal_claro
+f 13 9 12 16
+usemtl metal_claro
+f 10 14 15 11
+usemtl metal_claro
+f 12 11 15 16
+usemtl metal_claro
+f 13 14 10 9
+g tierra
+usemtl tierra
+f 17 18 19 20
+usemtl tierra
+f 22 21 24 23
+usemtl tierra
+f 21 17 20 24
+usemtl tierra
+f 18 22 23 19
+usemtl tierra
+f 20 19 23 24
+usemtl tierra
+f 21 22 18 17
+g tronco
+usemtl tierra
+f 25 26 27 28
+usemtl tierra
+f 30 29 32 31
+usemtl tierra
+f 29 25 28 32
+usemtl tierra
+f 26 30 31 27
+usemtl tierra
+f 28 27 31 32
+usemtl tierra
+f 29 30 26 25
+g hojas_0
+usemtl verde_claro
+f 33 34 35 36
+usemtl verde_claro
+f 38 37 40 39
+usemtl verde_claro
+f 37 33 36 40
+usemtl verde_claro
+f 34 38 39 35
+usemtl verde_claro
+f 36 35 39 40
+usemtl verde_claro
+f 37 38 34 33
+g hojas_1
+usemtl verde
+f 41 42 43 44
+usemtl verde
+f 46 45 48 47
+usemtl verde
+f 45 41 44 48
+usemtl verde
+f 42 46 47 43
+usemtl verde
+f 44 43 47 48
+usemtl verde
+f 45 46 42 41
+g hojas_2
+usemtl verde_claro
+f 49 50 51 52
+usemtl verde_claro
+f 54 53 56 55
+usemtl verde_claro
+f 53 49 52 56
+usemtl verde_claro
+f 50 54 55 51
+usemtl verde_claro
+f 52 51 55 56
+usemtl verde_claro
+f 53 54 50 49
+g hojas_3
+usemtl verde
+f 57 58 59 60
+usemtl verde
+f 62 61 64 63
+usemtl verde
+f 61 57 60 64
+usemtl verde
+f 58 62 63 59
+usemtl verde
+f 60 59 63 64
+usemtl verde
+f 61 62 58 57
+g hojas_4
+usemtl verde_claro
+f 65 66 67 68
+usemtl verde_claro
+f 70 69 72 71
+usemtl verde_claro
+f 69 65 68 72
+usemtl verde_claro
+f 66 70 71 67
+usemtl verde_claro
+f 68 67 71 72
+usemtl verde_claro
+f 69 70 66 65

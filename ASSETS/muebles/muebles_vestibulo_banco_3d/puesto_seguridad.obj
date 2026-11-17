@@ -1,0 +1,236 @@
+# puesto_seguridad low poly - quads
+# Y = arriba, frente = Z positivo, escala aproximada 1 unidad = 1 metro
+mtllib puesto_seguridad.mtl
+
+v -0.67000 0.00000 0.37000
+v 0.67000 0.00000 0.37000
+v 0.67000 1.05000 0.37000
+v -0.67000 1.05000 0.37000
+v -0.67000 0.00000 -0.38000
+v 0.67000 0.00000 -0.38000
+v 0.67000 1.05000 -0.38000
+v -0.67000 1.05000 -0.38000
+v -0.73000 1.04000 0.42000
+v 0.73000 1.04000 0.42000
+v 0.73000 1.14000 0.42000
+v -0.73000 1.14000 0.42000
+v -0.73000 1.04000 -0.43000
+v 0.73000 1.04000 -0.43000
+v 0.73000 1.14000 -0.43000
+v -0.73000 1.14000 -0.43000
+v -0.20000 0.46000 0.38900
+v 0.20000 0.46000 0.38900
+v 0.20000 0.80000 0.38900
+v -0.20000 0.80000 0.38900
+v -0.20000 0.46000 0.37500
+v 0.20000 0.46000 0.37500
+v 0.20000 0.80000 0.37500
+v -0.20000 0.80000 0.37500
+v -0.11000 0.50000 0.41000
+v 0.11000 0.50000 0.41000
+v 0.11000 0.76000 0.41000
+v -0.11000 0.76000 0.41000
+v -0.11000 0.50000 0.39000
+v 0.11000 0.50000 0.39000
+v 0.11000 0.76000 0.39000
+v -0.11000 0.76000 0.39000
+v -0.06000 0.55000 0.42900
+v 0.06000 0.55000 0.42900
+v 0.06000 0.65000 0.42900
+v -0.06000 0.65000 0.42900
+v -0.06000 0.55000 0.41200
+v 0.06000 0.55000 0.41200
+v 0.06000 0.65000 0.41200
+v -0.06000 0.65000 0.41200
+v -0.33730 1.22040 -0.16990
+v -0.08270 1.22040 -0.16990
+v -0.08270 1.38790 -0.16990
+v -0.33730 1.38790 -0.16990
+v -0.33730 1.22040 -0.20340
+v -0.08270 1.22040 -0.20340
+v -0.08270 1.38790 -0.20340
+v -0.33730 1.38790 -0.20340
+v -0.32055 1.23715 -0.16521
+v -0.09945 1.23715 -0.16521
+v -0.09945 1.37115 -0.16521
+v -0.32055 1.37115 -0.16521
+v -0.32055 1.23715 -0.16923
+v -0.09945 1.23715 -0.16923
+v -0.09945 1.37115 -0.16923
+v -0.32055 1.37115 -0.16923
+v -0.22206 1.16345 -0.17995
+v -0.19794 1.16345 -0.17995
+v -0.19794 1.22040 -0.17995
+v -0.22206 1.22040 -0.17995
+v -0.22206 1.16345 -0.20005
+v -0.19794 1.16345 -0.20005
+v -0.19794 1.22040 -0.20005
+v -0.22206 1.22040 -0.20005
+v -0.29040 1.14871 -0.14310
+v -0.12960 1.14871 -0.14310
+v -0.12960 1.16680 -0.14310
+v -0.29040 1.16680 -0.14310
+v -0.29040 1.14871 -0.23690
+v -0.12960 1.14871 -0.23690
+v -0.12960 1.16680 -0.23690
+v -0.29040 1.16680 -0.23690
+v 0.38000 1.15000 -0.04000
+v 0.48000 1.15000 -0.04000
+v 0.48000 1.33000 -0.04000
+v 0.38000 1.33000 -0.04000
+v 0.38000 1.15000 -0.16000
+v 0.48000 1.15000 -0.16000
+v 0.48000 1.33000 -0.16000
+v 0.38000 1.33000 -0.16000
+v 0.42400 1.30000 -0.09500
+v 0.43800 1.30000 -0.09500
+v 0.43800 1.61000 -0.09500
+v 0.42400 1.61000 -0.09500
+v 0.42400 1.30000 -0.11000
+v 0.43800 1.30000 -0.11000
+v 0.43800 1.61000 -0.11000
+v 0.42400 1.61000 -0.11000
+
+g mostrador
+usemtl metal_gris
+f 1 2 3 4
+usemtl metal_gris
+f 6 5 8 7
+usemtl metal_gris
+f 5 1 4 8
+usemtl metal_gris
+f 2 6 7 3
+usemtl metal_gris
+f 4 3 7 8
+usemtl metal_gris
+f 5 6 2 1
+g cubierta
+usemtl blanco
+f 9 10 11 12
+usemtl blanco
+f 14 13 16 15
+usemtl blanco
+f 13 9 12 16
+usemtl blanco
+f 10 14 15 11
+usemtl blanco
+f 12 11 15 16
+usemtl blanco
+f 13 14 10 9
+g placa
+usemtl azul_banco
+f 17 18 19 20
+usemtl azul_banco
+f 22 21 24 23
+usemtl azul_banco
+f 21 17 20 24
+usemtl azul_banco
+f 18 22 23 19
+usemtl azul_banco
+f 20 19 23 24
+usemtl azul_banco
+f 21 22 18 17
+g escudo
+usemtl metal_claro
+f 25 26 27 28
+usemtl metal_claro
+f 30 29 32 31
+usemtl metal_claro
+f 29 25 28 32
+usemtl metal_claro
+f 26 30 31 27
+usemtl metal_claro
+f 28 27 31 32
+usemtl metal_claro
+f 29 30 26 25
+g candado
+usemtl carbon
+f 33 34 35 36
+usemtl carbon
+f 38 37 40 39
+usemtl carbon
+f 37 33 36 40
+usemtl carbon
+f 34 38 39 35
+usemtl carbon
+f 36 35 39 40
+usemtl carbon
+f 37 38 34 33
+g pc_seguridad_pantalla_marco
+usemtl carbon
+f 41 42 43 44
+usemtl carbon
+f 46 45 48 47
+usemtl carbon
+f 45 41 44 48
+usemtl carbon
+f 42 46 47 43
+usemtl carbon
+f 44 43 47 48
+usemtl carbon
+f 45 46 42 41
+g pc_seguridad_pantalla
+usemtl pantalla
+f 49 50 51 52
+usemtl pantalla
+f 54 53 56 55
+usemtl pantalla
+f 53 49 52 56
+usemtl pantalla
+f 50 54 55 51
+usemtl pantalla
+f 52 51 55 56
+usemtl pantalla
+f 53 54 50 49
+g pc_seguridad_pedestal
+usemtl metal_oscuro
+f 57 58 59 60
+usemtl metal_oscuro
+f 62 61 64 63
+usemtl metal_oscuro
+f 61 57 60 64
+usemtl metal_oscuro
+f 58 62 63 59
+usemtl metal_oscuro
+f 60 59 63 64
+usemtl metal_oscuro
+f 61 62 58 57
+g pc_seguridad_base
+usemtl metal_oscuro
+f 65 66 67 68
+usemtl metal_oscuro
+f 70 69 72 71
+usemtl metal_oscuro
+f 69 65 68 72
+usemtl metal_oscuro
+f 66 70 71 67
+usemtl metal_oscuro
+f 68 67 71 72
+usemtl metal_oscuro
+f 69 70 66 65
+g radio
+usemtl carbon
+f 73 74 75 76
+usemtl carbon
+f 78 77 80 79
+usemtl carbon
+f 77 73 76 80
+usemtl carbon
+f 74 78 79 75
+usemtl carbon
+f 76 75 79 80
+usemtl carbon
+f 77 78 74 73
+g antena
+usemtl metal_oscuro
+f 81 82 83 84
+usemtl metal_oscuro
+f 86 85 88 87
+usemtl metal_oscuro
+f 85 81 84 88
+usemtl metal_oscuro
+f 82 86 87 83
+usemtl metal_oscuro
+f 84 83 87 88
+usemtl metal_oscuro
+f 85 86 82 81

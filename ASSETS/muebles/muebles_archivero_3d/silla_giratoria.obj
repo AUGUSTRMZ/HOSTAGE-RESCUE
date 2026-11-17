@@ -1,0 +1,274 @@
+# silla_giratoria low poly - quads
+# Y = arriba, frente = Z positivo, escala aproximada 1 unidad = 1 metro
+mtllib silla_giratoria.mtl
+
+v -0.32000 0.46000 0.30000
+v 0.32000 0.46000 0.30000
+v 0.32000 0.60000 0.30000
+v -0.32000 0.60000 0.30000
+v -0.32000 0.46000 -0.32000
+v 0.32000 0.46000 -0.32000
+v 0.32000 0.60000 -0.32000
+v -0.32000 0.60000 -0.32000
+v -0.31000 0.56000 -0.22000
+v 0.31000 0.56000 -0.22000
+v 0.31000 1.26000 -0.22000
+v -0.31000 1.26000 -0.22000
+v -0.31000 0.56000 -0.32000
+v 0.31000 0.56000 -0.32000
+v 0.31000 1.26000 -0.32000
+v -0.31000 1.26000 -0.32000
+v -0.35500 0.60000 0.13000
+v -0.28500 0.60000 0.13000
+v -0.28500 0.91000 0.13000
+v -0.35500 0.91000 0.13000
+v -0.35500 0.60000 -0.22000
+v -0.28500 0.60000 -0.22000
+v -0.28500 0.91000 -0.22000
+v -0.35500 0.91000 -0.22000
+v -0.38000 0.88000 0.23000
+v -0.26000 0.88000 0.23000
+v -0.26000 0.95000 0.23000
+v -0.38000 0.95000 0.23000
+v -0.38000 0.88000 -0.22000
+v -0.26000 0.88000 -0.22000
+v -0.26000 0.95000 -0.22000
+v -0.38000 0.95000 -0.22000
+v 0.28500 0.60000 0.13000
+v 0.35500 0.60000 0.13000
+v 0.35500 0.91000 0.13000
+v 0.28500 0.91000 0.13000
+v 0.28500 0.60000 -0.22000
+v 0.35500 0.60000 -0.22000
+v 0.35500 0.91000 -0.22000
+v 0.28500 0.91000 -0.22000
+v 0.26000 0.88000 0.23000
+v 0.38000 0.88000 0.23000
+v 0.38000 0.95000 0.23000
+v 0.26000 0.95000 0.23000
+v 0.26000 0.88000 -0.22000
+v 0.38000 0.88000 -0.22000
+v 0.38000 0.95000 -0.22000
+v 0.26000 0.95000 -0.22000
+v -0.06000 0.19000 0.06500
+v 0.06000 0.19000 0.06500
+v 0.06000 0.47000 0.06500
+v -0.06000 0.47000 0.06500
+v -0.06000 0.19000 -0.06500
+v 0.06000 0.19000 -0.06500
+v 0.06000 0.47000 -0.06500
+v -0.06000 0.47000 -0.06500
+v -0.38000 0.13000 0.04500
+v 0.38000 0.13000 0.04500
+v 0.38000 0.21000 0.04500
+v -0.38000 0.21000 0.04500
+v -0.38000 0.13000 -0.04500
+v 0.38000 0.13000 -0.04500
+v 0.38000 0.21000 -0.04500
+v -0.38000 0.21000 -0.04500
+v -0.05000 0.13000 0.38000
+v 0.05000 0.13000 0.38000
+v 0.05000 0.21000 0.38000
+v -0.05000 0.21000 0.38000
+v -0.05000 0.13000 -0.38000
+v 0.05000 0.13000 -0.38000
+v 0.05000 0.21000 -0.38000
+v -0.05000 0.21000 -0.38000
+v -0.43500 0.04500 0.05500
+v -0.32500 0.04500 0.05500
+v -0.32500 0.15000 0.05500
+v -0.43500 0.15000 0.05500
+v -0.43500 0.04500 -0.05500
+v -0.32500 0.04500 -0.05500
+v -0.32500 0.15000 -0.05500
+v -0.43500 0.15000 -0.05500
+v 0.32500 0.04500 0.05500
+v 0.43500 0.04500 0.05500
+v 0.43500 0.15000 0.05500
+v 0.32500 0.15000 0.05500
+v 0.32500 0.04500 -0.05500
+v 0.43500 0.04500 -0.05500
+v 0.43500 0.15000 -0.05500
+v 0.32500 0.15000 -0.05500
+v -0.05500 0.04500 -0.32500
+v 0.05500 0.04500 -0.32500
+v 0.05500 0.15000 -0.32500
+v -0.05500 0.15000 -0.32500
+v -0.05500 0.04500 -0.43500
+v 0.05500 0.04500 -0.43500
+v 0.05500 0.15000 -0.43500
+v -0.05500 0.15000 -0.43500
+v -0.05500 0.04500 0.43500
+v 0.05500 0.04500 0.43500
+v 0.05500 0.15000 0.43500
+v -0.05500 0.15000 0.43500
+v -0.05500 0.04500 0.32500
+v 0.05500 0.04500 0.32500
+v 0.05500 0.15000 0.32500
+v -0.05500 0.15000 0.32500
+
+g asiento
+usemtl carbon
+f 1 2 3 4
+usemtl carbon
+f 6 5 8 7
+usemtl carbon
+f 5 1 4 8
+usemtl carbon
+f 2 6 7 3
+usemtl carbon
+f 4 3 7 8
+usemtl carbon
+f 5 6 2 1
+g respaldo
+usemtl metal_oscuro
+f 9 10 11 12
+usemtl metal_oscuro
+f 14 13 16 15
+usemtl metal_oscuro
+f 13 9 12 16
+usemtl metal_oscuro
+f 10 14 15 11
+usemtl metal_oscuro
+f 12 11 15 16
+usemtl metal_oscuro
+f 13 14 10 9
+g brazos_soporte
+usemtl metal_gris
+f 17 18 19 20
+usemtl metal_gris
+f 22 21 24 23
+usemtl metal_gris
+f 21 17 20 24
+usemtl metal_gris
+f 18 22 23 19
+usemtl metal_gris
+f 20 19 23 24
+usemtl metal_gris
+f 21 22 18 17
+g brazos
+usemtl carbon
+f 25 26 27 28
+usemtl carbon
+f 30 29 32 31
+usemtl carbon
+f 29 25 28 32
+usemtl carbon
+f 26 30 31 27
+usemtl carbon
+f 28 27 31 32
+usemtl carbon
+f 29 30 26 25
+g brazos_soporte
+usemtl metal_gris
+f 33 34 35 36
+usemtl metal_gris
+f 38 37 40 39
+usemtl metal_gris
+f 37 33 36 40
+usemtl metal_gris
+f 34 38 39 35
+usemtl metal_gris
+f 36 35 39 40
+usemtl metal_gris
+f 37 38 34 33
+g brazos
+usemtl carbon
+f 41 42 43 44
+usemtl carbon
+f 46 45 48 47
+usemtl carbon
+f 45 41 44 48
+usemtl carbon
+f 42 46 47 43
+usemtl carbon
+f 44 43 47 48
+usemtl carbon
+f 45 46 42 41
+g pistón
+usemtl metal_oscuro
+f 49 50 51 52
+usemtl metal_oscuro
+f 54 53 56 55
+usemtl metal_oscuro
+f 53 49 52 56
+usemtl metal_oscuro
+f 50 54 55 51
+usemtl metal_oscuro
+f 52 51 55 56
+usemtl metal_oscuro
+f 53 54 50 49
+g cruz
+usemtl metal_oscuro
+f 57 58 59 60
+usemtl metal_oscuro
+f 62 61 64 63
+usemtl metal_oscuro
+f 61 57 60 64
+usemtl metal_oscuro
+f 58 62 63 59
+usemtl metal_oscuro
+f 60 59 63 64
+usemtl metal_oscuro
+f 61 62 58 57
+usemtl metal_oscuro
+f 65 66 67 68
+usemtl metal_oscuro
+f 70 69 72 71
+usemtl metal_oscuro
+f 69 65 68 72
+usemtl metal_oscuro
+f 66 70 71 67
+usemtl metal_oscuro
+f 68 67 71 72
+usemtl metal_oscuro
+f 69 70 66 65
+g ruedas
+usemtl carbon
+f 73 74 75 76
+usemtl carbon
+f 78 77 80 79
+usemtl carbon
+f 77 73 76 80
+usemtl carbon
+f 74 78 79 75
+usemtl carbon
+f 76 75 79 80
+usemtl carbon
+f 77 78 74 73
+usemtl carbon
+f 81 82 83 84
+usemtl carbon
+f 86 85 88 87
+usemtl carbon
+f 85 81 84 88
+usemtl carbon
+f 82 86 87 83
+usemtl carbon
+f 84 83 87 88
+usemtl carbon
+f 85 86 82 81
+usemtl carbon
+f 89 90 91 92
+usemtl carbon
+f 94 93 96 95
+usemtl carbon
+f 93 89 92 96
+usemtl carbon
+f 90 94 95 91
+usemtl carbon
+f 92 91 95 96
+usemtl carbon
+f 93 94 90 89
+usemtl carbon
+f 97 98 99 100
+usemtl carbon
+f 102 101 104 103
+usemtl carbon
+f 101 97 100 104
+usemtl carbon
+f 98 102 103 99
+usemtl carbon
+f 100 99 103 104
+usemtl carbon
+f 101 102 98 97

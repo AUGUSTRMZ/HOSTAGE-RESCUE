@@ -1,0 +1,36 @@
+# Colores MTL sin texturas externas, compatible con Blender y Unity
+
+newmtl metal_gris
+Ka 0.12 0.12 0.12
+Kd 0.490 0.530 0.570
+Ks 0.07 0.07 0.07
+Ns 20
+illum 2
+
+newmtl metal_claro
+Ka 0.12 0.12 0.12
+Kd 0.700 0.730 0.750
+Ks 0.07 0.07 0.07
+Ns 20
+illum 2
+
+newmtl metal_oscuro
+Ka 0.12 0.12 0.12
+Kd 0.260 0.290 0.330
+Ks 0.07 0.07 0.07
+Ns 20
+illum 2
+
+newmtl carbon
+Ka 0.12 0.12 0.12
+Kd 0.130 0.150 0.180
+Ks 0.07 0.07 0.07
+Ns 20
+illum 2
+
+newmtl blanco
+Ka 0.12 0.12 0.12
+Kd 0.890 0.910 0.910
+Ks 0.07 0.07 0.07
+Ns 20
+illum 2

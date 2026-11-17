@@ -1,0 +1,62 @@
+newmtl piel
+Ka 0.12 0.12 0.12
+Kd 0.880 0.680 0.530
+Ks 0.05 0.05 0.05
+Ns 8.0
+illum 2
+
+newmtl camisa
+Ka 0.12 0.12 0.12
+Kd 0.930 0.910 0.760
+Ks 0.05 0.05 0.05
+Ns 8.0
+illum 2
+
+newmtl pantalon
+Ka 0.12 0.12 0.12
+Kd 0.210 0.270 0.370
+Ks 0.05 0.05 0.05
+Ns 8.0
+illum 2
+
+newmtl negro
+Ka 0.12 0.12 0.12
+Kd 0.065 0.070 0.080
+Ks 0.05 0.05 0.05
+Ns 8.0
+illum 2
+
+newmtl cabello
+Ka 0.12 0.12 0.12
+Kd 0.170 0.100 0.060
+Ks 0.05 0.05 0.05
+Ns 8.0
+illum 2
+
+newmtl blanco
+Ka 0.12 0.12 0.12
+Kd 0.990 0.990 0.980
+Ks 0.05 0.05 0.05
+Ns 8.0
+illum 2
+
+newmtl boca
+Ka 0.12 0.12 0.12
+Kd 0.410 0.140 0.130
+Ks 0.05 0.05 0.05
+Ns 8.0
+illum 2
+
+newmtl detalle_camisa
+Ka 0.12 0.12 0.12
+Kd 0.740 0.710 0.550
+Ks 0.05 0.05 0.05
+Ns 8.0
+illum 2
+
+newmtl dorado
+Ka 0.12 0.12 0.12
+Kd 0.880 0.670 0.180
+Ks 0.05 0.05 0.05
+Ns 8.0
+illum 2

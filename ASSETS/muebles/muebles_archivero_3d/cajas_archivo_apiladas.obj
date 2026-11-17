@@ -1,0 +1,380 @@
+# cajas_archivo_apiladas low poly - quads
+# Y = arriba, frente = Z positivo, escala aproximada 1 unidad = 1 metro
+mtllib cajas_archivo_apiladas.mtl
+
+v -0.59500 0.00000 0.24000
+v -0.04500 0.00000 0.24000
+v -0.04500 0.34000 0.24000
+v -0.59500 0.34000 0.24000
+v -0.59500 0.00000 -0.24000
+v -0.04500 0.00000 -0.24000
+v -0.04500 0.34000 -0.24000
+v -0.59500 0.34000 -0.24000
+v -0.61000 0.32500 0.25500
+v -0.03000 0.32500 0.25500
+v -0.03000 0.38000 0.25500
+v -0.61000 0.38000 0.25500
+v -0.61000 0.32500 -0.25500
+v -0.03000 0.32500 -0.25500
+v -0.03000 0.38000 -0.25500
+v -0.61000 0.38000 -0.25500
+v -0.41750 0.12745 0.24600
+v -0.22250 0.12745 0.24600
+v -0.22250 0.19895 0.24600
+v -0.41750 0.19895 0.24600
+v -0.41750 0.12745 0.24000
+v -0.22250 0.12745 0.24000
+v -0.22250 0.19895 0.24000
+v -0.41750 0.19895 0.24000
+v -0.37850 0.16515 0.25000
+v -0.26475 0.16515 0.25000
+v -0.26475 0.17360 0.25000
+v -0.37850 0.17360 0.25000
+v -0.37850 0.16515 0.24700
+v -0.26475 0.16515 0.24700
+v -0.26475 0.17360 0.24700
+v -0.37850 0.17360 0.24700
+v -0.37850 0.14760 0.25000
+v -0.30050 0.14760 0.25000
+v -0.30050 0.15605 0.25000
+v -0.37850 0.15605 0.25000
+v -0.37850 0.14760 0.24700
+v -0.30050 0.14760 0.24700
+v -0.30050 0.15605 0.24700
+v -0.37850 0.15605 0.24700
+v -0.39000 0.30800 0.26100
+v -0.25000 0.30800 0.26100
+v -0.25000 0.32500 0.26100
+v -0.39000 0.32500 0.26100
+v -0.39000 0.30800 0.25200
+v -0.25000 0.30800 0.25200
+v -0.25000 0.32500 0.25200
+v -0.39000 0.32500 0.25200
+v 0.04500 0.00000 0.24000
+v 0.59500 0.00000 0.24000
+v 0.59500 0.34000 0.24000
+v 0.04500 0.34000 0.24000
+v 0.04500 0.00000 -0.24000
+v 0.59500 0.00000 -0.24000
+v 0.59500 0.34000 -0.24000
+v 0.04500 0.34000 -0.24000
+v 0.03000 0.32500 0.25500
+v 0.61000 0.32500 0.25500
+v 0.61000 0.38000 0.25500
+v 0.03000 0.38000 0.25500
+v 0.03000 0.32500 -0.25500
+v 0.61000 0.32500 -0.25500
+v 0.61000 0.38000 -0.25500
+v 0.03000 0.38000 -0.25500
+v 0.22250 0.12745 0.24600
+v 0.41750 0.12745 0.24600
+v 0.41750 0.19895 0.24600
+v 0.22250 0.19895 0.24600
+v 0.22250 0.12745 0.24000
+v 0.41750 0.12745 0.24000
+v 0.41750 0.19895 0.24000
+v 0.22250 0.19895 0.24000
+v 0.26150 0.16515 0.25000
+v 0.37525 0.16515 0.25000
+v 0.37525 0.17360 0.25000
+v 0.26150 0.17360 0.25000
+v 0.26150 0.16515 0.24700
+v 0.37525 0.16515 0.24700
+v 0.37525 0.17360 0.24700
+v 0.26150 0.17360 0.24700
+v 0.26150 0.14760 0.25000
+v 0.33950 0.14760 0.25000
+v 0.33950 0.15605 0.25000
+v 0.26150 0.15605 0.25000
+v 0.26150 0.14760 0.24700
+v 0.33950 0.14760 0.24700
+v 0.33950 0.15605 0.24700
+v 0.26150 0.15605 0.24700
+v 0.25000 0.30800 0.26100
+v 0.39000 0.30800 0.26100
+v 0.39000 0.32500 0.26100
+v 0.25000 0.32500 0.26100
+v 0.25000 0.30800 0.25200
+v 0.39000 0.30800 0.25200
+v 0.39000 0.32500 0.25200
+v 0.25000 0.32500 0.25200
+v -0.27500 0.40000 0.24000
+v 0.27500 0.40000 0.24000
+v 0.27500 0.74000 0.24000
+v -0.27500 0.74000 0.24000
+v -0.27500 0.40000 -0.24000
+v 0.27500 0.40000 -0.24000
+v 0.27500 0.74000 -0.24000
+v -0.27500 0.74000 -0.24000
+v -0.29000 0.72500 0.25500
+v 0.29000 0.72500 0.25500
+v 0.29000 0.78000 0.25500
+v -0.29000 0.78000 0.25500
+v -0.29000 0.72500 -0.25500
+v 0.29000 0.72500 -0.25500
+v 0.29000 0.78000 -0.25500
+v -0.29000 0.78000 -0.25500
+v -0.09750 0.52745 0.24600
+v 0.09750 0.52745 0.24600
+v 0.09750 0.59895 0.24600
+v -0.09750 0.59895 0.24600
+v -0.09750 0.52745 0.24000
+v 0.09750 0.52745 0.24000
+v 0.09750 0.59895 0.24000
+v -0.09750 0.59895 0.24000
+v -0.05850 0.56515 0.25000
+v 0.05525 0.56515 0.25000
+v 0.05525 0.57360 0.25000
+v -0.05850 0.57360 0.25000
+v -0.05850 0.56515 0.24700
+v 0.05525 0.56515 0.24700
+v 0.05525 0.57360 0.24700
+v -0.05850 0.57360 0.24700
+v -0.05850 0.54760 0.25000
+v 0.01950 0.54760 0.25000
+v 0.01950 0.55605 0.25000
+v -0.05850 0.55605 0.25000
+v -0.05850 0.54760 0.24700
+v 0.01950 0.54760 0.24700
+v 0.01950 0.55605 0.24700
+v -0.05850 0.55605 0.24700
+v -0.07000 0.70800 0.26100
+v 0.07000 0.70800 0.26100
+v 0.07000 0.72500 0.26100
+v -0.07000 0.72500 0.26100
+v -0.07000 0.70800 0.25200
+v 0.07000 0.70800 0.25200
+v 0.07000 0.72500 0.25200
+v -0.07000 0.72500 0.25200
+
+g caja_0_caja
+usemtl marfil
+f 1 2 3 4
+usemtl marfil
+f 6 5 8 7
+usemtl marfil
+f 5 1 4 8
+usemtl marfil
+f 2 6 7 3
+usemtl marfil
+f 4 3 7 8
+usemtl marfil
+f 5 6 2 1
+g caja_0_tapa
+usemtl papel
+f 9 10 11 12
+usemtl papel
+f 14 13 16 15
+usemtl papel
+f 13 9 12 16
+usemtl papel
+f 10 14 15 11
+usemtl papel
+f 12 11 15 16
+usemtl papel
+f 13 14 10 9
+g etiqueta
+usemtl blanco
+f 17 18 19 20
+usemtl blanco
+f 22 21 24 23
+usemtl blanco
+f 21 17 20 24
+usemtl blanco
+f 18 22 23 19
+usemtl blanco
+f 20 19 23 24
+usemtl blanco
+f 21 22 18 17
+g marca_etiqueta
+usemtl metal_gris
+f 25 26 27 28
+usemtl metal_gris
+f 30 29 32 31
+usemtl metal_gris
+f 29 25 28 32
+usemtl metal_gris
+f 26 30 31 27
+usemtl metal_gris
+f 28 27 31 32
+usemtl metal_gris
+f 29 30 26 25
+usemtl metal_gris
+f 33 34 35 36
+usemtl metal_gris
+f 38 37 40 39
+usemtl metal_gris
+f 37 33 36 40
+usemtl metal_gris
+f 34 38 39 35
+usemtl metal_gris
+f 36 35 39 40
+usemtl metal_gris
+f 37 38 34 33
+g caja_0_asa
+usemtl metal_oscuro
+f 41 42 43 44
+usemtl metal_oscuro
+f 46 45 48 47
+usemtl metal_oscuro
+f 45 41 44 48
+usemtl metal_oscuro
+f 42 46 47 43
+usemtl metal_oscuro
+f 44 43 47 48
+usemtl metal_oscuro
+f 45 46 42 41
+g caja_1_caja
+usemtl marfil
+f 49 50 51 52
+usemtl marfil
+f 54 53 56 55
+usemtl marfil
+f 53 49 52 56
+usemtl marfil
+f 50 54 55 51
+usemtl marfil
+f 52 51 55 56
+usemtl marfil
+f 53 54 50 49
+g caja_1_tapa
+usemtl papel
+f 57 58 59 60
+usemtl papel
+f 62 61 64 63
+usemtl papel
+f 61 57 60 64
+usemtl papel
+f 58 62 63 59
+usemtl papel
+f 60 59 63 64
+usemtl papel
+f 61 62 58 57
+g etiqueta
+usemtl blanco
+f 65 66 67 68
+usemtl blanco
+f 70 69 72 71
+usemtl blanco
+f 69 65 68 72
+usemtl blanco
+f 66 70 71 67
+usemtl blanco
+f 68 67 71 72
+usemtl blanco
+f 69 70 66 65
+g marca_etiqueta
+usemtl metal_gris
+f 73 74 75 76
+usemtl metal_gris
+f 78 77 80 79
+usemtl metal_gris
+f 77 73 76 80
+usemtl metal_gris
+f 74 78 79 75
+usemtl metal_gris
+f 76 75 79 80
+usemtl metal_gris
+f 77 78 74 73
+usemtl metal_gris
+f 81 82 83 84
+usemtl metal_gris
+f 86 85 88 87
+usemtl metal_gris
+f 85 81 84 88
+usemtl metal_gris
+f 82 86 87 83
+usemtl metal_gris
+f 84 83 87 88
+usemtl metal_gris
+f 85 86 82 81
+g caja_1_asa
+usemtl metal_oscuro
+f 89 90 91 92
+usemtl metal_oscuro
+f 94 93 96 95
+usemtl metal_oscuro
+f 93 89 92 96
+usemtl metal_oscuro
+f 90 94 95 91
+usemtl metal_oscuro
+f 92 91 95 96
+usemtl metal_oscuro
+f 93 94 90 89
+g caja_2_caja
+usemtl marfil
+f 97 98 99 100
+usemtl marfil
+f 102 101 104 103
+usemtl marfil
+f 101 97 100 104
+usemtl marfil
+f 98 102 103 99
+usemtl marfil
+f 100 99 103 104
+usemtl marfil
+f 101 102 98 97
+g caja_2_tapa
+usemtl papel
+f 105 106 107 108
+usemtl papel
+f 110 109 112 111
+usemtl papel
+f 109 105 108 112
+usemtl papel
+f 106 110 111 107
+usemtl papel
+f 108 107 111 112
+usemtl papel
+f 109 110 106 105
+g etiqueta
+usemtl blanco
+f 113 114 115 116
+usemtl blanco
+f 118 117 120 119
+usemtl blanco
+f 117 113 116 120
+usemtl blanco
+f 114 118 119 115
+usemtl blanco
+f 116 115 119 120
+usemtl blanco
+f 117 118 114 113
+g marca_etiqueta
+usemtl metal_gris
+f 121 122 123 124
+usemtl metal_gris
+f 126 125 128 127
+usemtl metal_gris
+f 125 121 124 128
+usemtl metal_gris
+f 122 126 127 123
+usemtl metal_gris
+f 124 123 127 128
+usemtl metal_gris
+f 125 126 122 121
+usemtl metal_gris
+f 129 130 131 132
+usemtl metal_gris
+f 134 133 136 135
+usemtl metal_gris
+f 133 129 132 136
+usemtl metal_gris
+f 130 134 135 131
+usemtl metal_gris
+f 132 131 135 136
+usemtl metal_gris
+f 133 134 130 129
+g caja_2_asa
+usemtl metal_oscuro
+f 137 138 139 140
+usemtl metal_oscuro
+f 142 141 144 143
+usemtl metal_oscuro
+f 141 137 140 144
+usemtl metal_oscuro
+f 138 142 143 139
+usemtl metal_oscuro
+f 140 139 143 144
+usemtl metal_oscuro
+f 141 142 138 137
