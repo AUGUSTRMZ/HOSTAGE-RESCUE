@@ -1,0 +1,33 @@
+# Color materials for Camara_CCTV
+newmtl grafito
+Ka 0.060 0.060 0.060
+Kd 0.105 0.130 0.150
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl metal
+Ka 0.060 0.060 0.060
+Kd 0.360 0.410 0.450
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl blanco
+Ka 0.060 0.060 0.060
+Kd 0.880 0.880 0.830
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl pantalla
+Ka 0.060 0.060 0.060
+Kd 0.120 0.260 0.330
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+

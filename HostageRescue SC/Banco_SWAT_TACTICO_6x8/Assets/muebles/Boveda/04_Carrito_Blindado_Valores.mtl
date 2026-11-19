@@ -1,0 +1,64 @@
+# MTL colors for 04_Carrito_Blindado_Valores
+newmtl gold
+Ka 0.1360 0.1071 0.0493
+Kd 0.8000 0.6300 0.2900
+Ks 0.680 0.680 0.680
+Ns 280
+d 1.000
+illum 2
+
+newmtl metal_black
+Ka 0.0119 0.0153 0.0187
+Kd 0.0700 0.0900 0.1100
+Ks 0.600 0.600 0.600
+Ns 260
+d 1.000
+illum 2
+
+newmtl metal_dark
+Ka 0.0187 0.0272 0.0323
+Kd 0.1100 0.1600 0.1900
+Ks 0.680 0.680 0.680
+Ns 300
+d 1.000
+illum 2
+
+newmtl metal_edge
+Ka 0.0714 0.0799 0.0765
+Kd 0.4200 0.4700 0.4500
+Ks 0.700 0.700 0.700
+Ns 250
+d 1.000
+illum 2
+
+newmtl metal_light
+Ka 0.1122 0.1241 0.1258
+Kd 0.6600 0.7300 0.7400
+Ks 0.720 0.720 0.720
+Ns 300
+d 1.000
+illum 2
+
+newmtl metal_mid
+Ka 0.0527 0.0646 0.0714
+Kd 0.3100 0.3800 0.4200
+Ks 0.600 0.600 0.600
+Ns 240
+d 1.000
+illum 2
+
+newmtl metal_silver
+Ka 0.1360 0.1445 0.1445
+Kd 0.8000 0.8500 0.8500
+Ks 0.780 0.780 0.780
+Ns 320
+d 1.000
+illum 2
+
+newmtl wheel
+Ka 0.0094 0.0102 0.0102
+Kd 0.0550 0.0600 0.0600
+Ks 0.220 0.220 0.220
+Ns 80
+d 1.000
+illum 2

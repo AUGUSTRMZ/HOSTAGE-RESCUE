@@ -1,0 +1,49 @@
+# Materiales PBR aproximados, sin texturas externas
+newmtl MetalOscuro
+Ka 0.053 0.060 0.067
+Kd 0.220 0.250 0.280
+Ks 0.120 0.120 0.120
+Ns 40.000
+d 1.0
+illum 2
+
+newmtl Metal
+Ka 0.120 0.130 0.134
+Kd 0.500 0.540 0.560
+Ks 0.120 0.120 0.120
+Ns 40.000
+d 1.0
+illum 2
+
+newmtl Laton
+Ka 0.182 0.137 0.067
+Kd 0.760 0.570 0.280
+Ks 0.120 0.120 0.120
+Ns 40.000
+d 1.0
+illum 2
+
+newmtl Gris
+Ka 0.094 0.096 0.098
+Kd 0.390 0.400 0.410
+Ks 0.120 0.120 0.120
+Ns 40.000
+d 1.0
+illum 2
+
+newmtl Papel
+Ka 0.221 0.209 0.168
+Kd 0.920 0.870 0.700
+Ks 0.120 0.120 0.120
+Ns 40.000
+d 1.0
+illum 2
+
+newmtl Moneda
+Ka 0.166 0.137 0.058
+Kd 0.690 0.570 0.240
+Ks 0.120 0.120 0.120
+Ns 40.000
+d 1.0
+illum 2
+

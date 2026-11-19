@@ -1,0 +1,25 @@
+# Color materials for Mesa_Revision_Documentos
+newmtl roble_claro
+Ka 0.060 0.060 0.060
+Kd 0.630 0.440 0.260
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl nogal
+Ka 0.060 0.060 0.060
+Kd 0.230 0.130 0.075
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl cuero_oscuro
+Ka 0.060 0.060 0.060
+Kd 0.140 0.105 0.090
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+

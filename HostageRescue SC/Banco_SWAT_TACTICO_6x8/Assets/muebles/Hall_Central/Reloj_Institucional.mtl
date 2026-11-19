@@ -1,0 +1,25 @@
+# Color materials for Reloj_Institucional
+newmtl nogal
+Ka 0.060 0.060 0.060
+Kd 0.230 0.130 0.075
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl papel
+Ka 0.060 0.060 0.060
+Kd 0.880 0.860 0.770
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl negro
+Ka 0.060 0.060 0.060
+Kd 0.075 0.080 0.085
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+

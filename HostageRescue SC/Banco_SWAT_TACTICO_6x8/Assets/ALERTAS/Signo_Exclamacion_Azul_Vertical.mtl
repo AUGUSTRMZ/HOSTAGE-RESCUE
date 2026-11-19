@@ -1,0 +1,33 @@
+# Materiales low-poly originales para Unity (RGB 0..1)
+newmtl Azul_Frontal
+Ka 0.0162 0.1404 0.2673
+Kd 0.0600 0.5200 0.9900
+Ks 0.08 0.08 0.08
+Ns 28
+illum 2
+d 1.0
+
+newmtl Azul_Bisel
+Ka 0.0729 0.2079 0.2700
+Kd 0.2700 0.7700 1.0000
+Ks 0.08 0.08 0.08
+Ns 28
+illum 2
+d 1.0
+
+newmtl Azul_Lateral
+Ka 0.0095 0.0621 0.1674
+Kd 0.0350 0.2300 0.6200
+Ks 0.08 0.08 0.08
+Ns 28
+illum 2
+d 1.0
+
+newmtl Azul_Posterior
+Ka 0.0149 0.1215 0.2376
+Kd 0.0550 0.4500 0.8800
+Ks 0.08 0.08 0.08
+Ns 28
+illum 2
+d 1.0
+

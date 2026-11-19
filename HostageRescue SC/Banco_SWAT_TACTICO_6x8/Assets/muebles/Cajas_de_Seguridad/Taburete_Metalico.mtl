@@ -1,0 +1,17 @@
+# Color materials for Taburete_Metalico
+newmtl cuero
+Ka 0.060 0.060 0.060
+Kd 0.240 0.160 0.120
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl metal
+Ka 0.060 0.060 0.060
+Kd 0.360 0.410 0.450
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+

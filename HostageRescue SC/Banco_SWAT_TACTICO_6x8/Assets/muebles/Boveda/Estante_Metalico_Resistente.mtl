@@ -1,0 +1,33 @@
+# Color materials for Estante_Metalico_Resistente
+newmtl grafito
+Ka 0.060 0.060 0.060
+Kd 0.105 0.130 0.150
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl acero
+Ka 0.060 0.060 0.060
+Kd 0.580 0.660 0.710
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl roble
+Ka 0.060 0.060 0.060
+Kd 0.390 0.240 0.130
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl papel
+Ka 0.060 0.060 0.060
+Kd 0.880 0.860 0.770
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+

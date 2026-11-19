@@ -1,0 +1,65 @@
+# Materiales PBR aproximados, sin texturas externas
+newmtl Nogal
+Ka 0.065 0.038 0.025
+Kd 0.270 0.160 0.105
+Ks 0.120 0.120 0.120
+Ns 40.000
+d 1.0
+illum 2
+
+newmtl NogalClaro
+Ka 0.106 0.065 0.038
+Kd 0.440 0.270 0.160
+Ks 0.120 0.120 0.120
+Ns 40.000
+d 1.0
+illum 2
+
+newmtl NogalSombra
+Ka 0.038 0.023 0.016
+Kd 0.160 0.095 0.068
+Ks 0.120 0.120 0.120
+Ns 40.000
+d 1.0
+illum 2
+
+newmtl Laton
+Ka 0.182 0.137 0.067
+Kd 0.760 0.570 0.280
+Ks 0.120 0.120 0.120
+Ns 40.000
+d 1.0
+illum 2
+
+newmtl Marmol
+Ka 0.182 0.185 0.175
+Kd 0.760 0.770 0.730
+Ks 0.120 0.120 0.120
+Ns 40.000
+d 1.0
+illum 2
+
+newmtl Vidrio
+Ka 0.125 0.168 0.185
+Kd 0.520 0.700 0.770
+Ks 0.120 0.120 0.120
+Ns 40.000
+d 1.0
+illum 2
+
+newmtl PiedraOscura
+Ka 0.048 0.055 0.060
+Kd 0.200 0.230 0.250
+Ks 0.120 0.120 0.120
+Ns 40.000
+d 1.0
+illum 2
+
+newmtl MetalClaro
+Ka 0.178 0.182 0.180
+Kd 0.740 0.760 0.750
+Ks 0.120 0.120 0.120
+Ns 40.000
+d 1.0
+illum 2
+

@@ -1,0 +1,56 @@
+# MTL colors for 08_Cajas_Valores_Apilables
+newmtl gold
+Ka 0.1360 0.1071 0.0493
+Kd 0.8000 0.6300 0.2900
+Ks 0.680 0.680 0.680
+Ns 280
+d 1.000
+illum 2
+
+newmtl metal_black
+Ka 0.0119 0.0153 0.0187
+Kd 0.0700 0.0900 0.1100
+Ks 0.600 0.600 0.600
+Ns 260
+d 1.000
+illum 2
+
+newmtl metal_blue
+Ka 0.0204 0.0459 0.0544
+Kd 0.1200 0.2700 0.3200
+Ks 0.420 0.420 0.420
+Ns 180
+d 1.000
+illum 2
+
+newmtl metal_dark
+Ka 0.0187 0.0272 0.0323
+Kd 0.1100 0.1600 0.1900
+Ks 0.680 0.680 0.680
+Ns 300
+d 1.000
+illum 2
+
+newmtl metal_mid
+Ka 0.0527 0.0646 0.0714
+Kd 0.3100 0.3800 0.4200
+Ks 0.600 0.600 0.600
+Ns 240
+d 1.000
+illum 2
+
+newmtl metal_silver
+Ka 0.1360 0.1445 0.1445
+Kd 0.8000 0.8500 0.8500
+Ks 0.780 0.780 0.780
+Ns 320
+d 1.000
+illum 2
+
+newmtl plastic_gray
+Ka 0.0510 0.0612 0.0663
+Kd 0.3000 0.3600 0.3900
+Ks 0.180 0.180 0.180
+Ns 90
+d 1.000
+illum 2

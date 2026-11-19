@@ -1,0 +1,56 @@
+# MTL colors for 09_Camara_Domo_PTZ_Premium
+newmtl camera_gray
+Ka 0.0884 0.1037 0.1088
+Kd 0.5200 0.6100 0.6400
+Ks 0.620 0.620 0.620
+Ns 220
+d 1.000
+illum 2
+
+newmtl camera_white
+Ka 0.1445 0.1513 0.1496
+Kd 0.8500 0.8900 0.8800
+Ks 0.560 0.560 0.560
+Ns 200
+d 1.000
+illum 2
+
+newmtl glass_black
+Ka 0.0060 0.0111 0.0133
+Kd 0.0350 0.0650 0.0780
+Ks 0.820 0.820 0.820
+Ns 420
+d 1.000
+illum 2
+
+newmtl glass_blue
+Ka 0.0255 0.0578 0.0714
+Kd 0.1500 0.3400 0.4200
+Ks 0.840 0.840 0.840
+Ns 440
+d 1.000
+illum 2
+
+newmtl metal_black
+Ka 0.0119 0.0153 0.0187
+Kd 0.0700 0.0900 0.1100
+Ks 0.600 0.600 0.600
+Ns 260
+d 1.000
+illum 2
+
+newmtl metal_mid
+Ka 0.0527 0.0646 0.0714
+Kd 0.3100 0.3800 0.4200
+Ks 0.600 0.600 0.600
+Ns 240
+d 1.000
+illum 2
+
+newmtl metal_silver
+Ka 0.1360 0.1445 0.1445
+Kd 0.8000 0.8500 0.8500
+Ks 0.780 0.780 0.780
+Ns 320
+d 1.000
+illum 2

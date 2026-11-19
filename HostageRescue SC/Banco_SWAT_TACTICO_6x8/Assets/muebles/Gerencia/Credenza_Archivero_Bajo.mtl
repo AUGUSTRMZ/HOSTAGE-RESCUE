@@ -1,0 +1,33 @@
+# Color materials for Credenza_Archivero_Bajo
+newmtl nogal
+Ka 0.060 0.060 0.060
+Kd 0.230 0.130 0.075
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl roble_claro
+Ka 0.060 0.060 0.060
+Kd 0.630 0.440 0.260
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl roble
+Ka 0.060 0.060 0.060
+Kd 0.390 0.240 0.130
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl laton
+Ka 0.060 0.060 0.060
+Kd 0.790 0.590 0.230
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+

@@ -1,0 +1,33 @@
+# Color materials for Panel_Acceso_Biometrico
+newmtl grafito
+Ka 0.060 0.060 0.060
+Kd 0.105 0.130 0.150
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl pantalla_clara
+Ka 0.060 0.060 0.060
+Kd 0.240 0.510 0.650
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl plata
+Ka 0.060 0.060 0.060
+Kd 0.770 0.810 0.830
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl verde
+Ka 0.060 0.060 0.060
+Kd 0.180 0.370 0.270
+Ks 0.120 0.120 0.120
+Ns 24.0
+d 1.0
+illum 2
+
