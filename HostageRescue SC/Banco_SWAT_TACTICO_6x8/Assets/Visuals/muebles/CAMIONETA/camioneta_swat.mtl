@@ -1,0 +1,71 @@
+newmtl black
+Ka 0.0105 0.0120 0.0135
+Kd 0.035 0.04 0.045
+Ks 0.08 0.08 0.08
+Ns 20
+d 1
+illum 2
+
+newmtl panel
+Ka 0.0225 0.0240 0.0255
+Kd 0.075 0.08 0.085
+Ks 0.08 0.08 0.08
+Ns 20
+d 1
+illum 2
+
+newmtl glass
+Ka 0.0300 0.0570 0.0690
+Kd 0.1 0.19 0.23
+Ks 0.08 0.08 0.08
+Ns 20
+d 1
+illum 2
+
+newmtl rubber
+Ka 0.0054 0.0054 0.0060
+Kd 0.018 0.018 0.02
+Ks 0.08 0.08 0.08
+Ns 20
+d 1
+illum 2
+
+newmtl steel
+Ka 0.0840 0.0900 0.0960
+Kd 0.28 0.3 0.32
+Ks 0.08 0.08 0.08
+Ns 20
+d 1
+illum 2
+
+newmtl yellow
+Ka 0.2850 0.2160 0.0105
+Kd 0.95 0.72 0.035
+Ks 0.08 0.08 0.08
+Ns 20
+d 1
+illum 2
+
+newmtl red
+Ka 0.1950 0.0105 0.0075
+Kd 0.65 0.035 0.025
+Ks 0.08 0.08 0.08
+Ns 20
+d 1
+illum 2
+
+newmtl white
+Ka 0.2550 0.2580 0.2340
+Kd 0.85 0.86 0.78
+Ks 0.08 0.08 0.08
+Ns 20
+d 1
+illum 2
+
+newmtl blue
+Ka 0.0135 0.0690 0.1950
+Kd 0.045 0.23 0.65
+Ks 0.08 0.08 0.08
+Ns 20
+d 1
+illum 2
