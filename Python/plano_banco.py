@@ -1,15 +1,15 @@
-# plano_banco.py
+
 # aqui leemos el archivo del tablero que nos dio el profe que se llama final.txt
 # tambien estan dos funciones chiquitas que usan los demas archivos
 # una para saber cual es la linea entre dos casillas y otra para saber si una casilla es del banco o de la calle
 
 # asi viene el archivo del profe y las filas y columnas empiezan en 1
-#   6 renglones con 8 codigos de 4 numeros que dicen donde hay muro
-#      los 4 numeros son arriba izquierda abajo y derecha y el 1 quiere decir que si hay muro
-#   3 renglones de puntos de interes con fila columna y v si es rehen o f si es falsa alarma
-#   10 renglones de casillas que empiezan con gas toxico que en flash point es el fuego
-#   8 renglones de puertas con fila1 columna1 fila2 columna2 porque cada puerta esta entre dos casillas
-#   4 renglones de entradas al banco con fila y columna
+# 6 renglones con 8 codigos de 4 numeros que dicen donde hay muro
+# los 4 numeros son arriba izquierda abajo y derecha y el 1 quiere decir que si hay muro
+# 3 renglones de puntos de interes con fila columna y v si es rehen o f si es falsa alarma
+# 10 renglones de casillas que empiezan con gas toxico que en flash point es el fuego
+# 8 renglones de puertas con fila1 columna1 fila2 columna2 porque cada puerta esta entre dos casillas
+# 4 renglones de entradas al banco con fila y columna
 
 # traemos el tamaño del banco de nuestro archivo de constantes
 from rescate_constantes import FILAS_BANCO, COLUMNAS_BANCO
