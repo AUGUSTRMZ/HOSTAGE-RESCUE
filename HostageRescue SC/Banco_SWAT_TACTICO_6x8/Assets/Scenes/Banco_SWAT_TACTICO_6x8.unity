@@ -13922,6 +13922,61 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1081443664}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1081911227
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1081911229}
+  - component: {fileID: 1081911228}
+  m_Layer: 0
+  m_Name: RescueSimulatorController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1081911228
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1081911227}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58f03a0563e584848b3f581e9b5f9ae8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RescueSimulationController
+  api: {fileID: 1785091210}
+  grid: {fileID: 1265202419}
+  gameManager: {fileID: 388831148}
+  ui: {fileID: 1587403150}
+  gasPrefab: {fileID: 5268462964455051734, guid: 35fe3b60d3a2e414e8a8a67d20438fac, type: 3}
+  poiPrefab: {fileID: 3395640247733501651, guid: d2aac0f1b75a86e48a4631175542c191, type: 3}
+  hostagePrefab: {fileID: 2921989032024632304, guid: c18a33241f830c84d9a807a7cce2a13d, type: 3}
+  gasParent: {fileID: 1504954041}
+  poiParent: {fileID: 1011088241}
+  hostageParent: {fileID: 1875892834}
+  secondsBetweenTurns: 0.3
+--- !u!4 &1081911229
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1081911227}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 21.98262, y: -0.06, z: 25.03388}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1100826343
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23385,6 +23440,52 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1781752047}
   m_CullTransparentMesh: 1
+--- !u!1 &1785091208
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1785091209}
+  - component: {fileID: 1785091210}
+  m_Layer: 0
+  m_Name: RescueApiClient
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1785091209
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1785091208}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 21.98262, y: -0.06, z: 25.03388}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1785091210
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1785091208}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82de0efbd00ac7b43b233a4ef3990462, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RescueApiClient
+  baseUrl: http://localhost:8585
+  timeoutSeconds: 15
 --- !u!1001 &1797565647
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -28809,3 +28910,5 @@ SceneRoots:
   - {fileID: 1220597485}
   - {fileID: 1388364663}
   - {fileID: 83335514}
+  - {fileID: 1785091209}
+  - {fileID: 1081911229}
