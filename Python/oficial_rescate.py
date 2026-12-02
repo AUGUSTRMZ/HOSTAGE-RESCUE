@@ -126,8 +126,8 @@ class Oficial(Agent):
             elif estado_puerta == "abierta":
                 # la puede cerrar con 1
                 opciones.append(("cerrar_puerta", otra, 1))
-            # si no hay puerta pero hay un muro que sigue en pie
-            elif modelo.muro_intacto(linea):
+            # si no hay puerta pero hay un muro destructible que sigue en pie
+            elif modelo.muro_destructible(linea):
                 # le puede pegar con el ariete con 2
                 opciones.append(("ariete", otra, 2))
 

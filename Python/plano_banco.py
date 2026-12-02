@@ -12,7 +12,10 @@
 # 4 renglones de entradas al banco con fila y columna
 
 # traemos el tamaño del banco de nuestro archivo de constantes
-from rescate_constantes import FILAS_BANCO, COLUMNAS_BANCO
+import json
+from pathlib import Path
+
+from rescate_constantes import FILAS_BANCO, COLUMNAS_BANCO, DIRECCIONES
 
 
 # esta funcion nos da la linea que separa dos casillas que estan juntas
@@ -35,7 +38,7 @@ def es_interior(casilla):
 
 
 # esta funcion lee el archivo del tablero y nos regresa todo ordenadito en un diccionario
-def leer_plano(ruta):
+def leer_plano_original(ruta):
     # aqui vamos a guardar los renglones del archivo
     lineas = []
     # abrimos el archivo
@@ -103,4 +106,99 @@ def leer_plano(ruta):
 
     # si el archivo trae algo mas al final como el comentario que trae el del profe no lo leemos
     # regresamos todo el tablero ya acomodado
+    return plano
+
+
+# leemos el mapa de unity y conservamos los puntos de interes y el gas inicial del profe
+# el archivo original no se modifica
+
+def leer_plano(ruta):
+    ruta = Path(ruta)
+    if not ruta.is_absolute() and not ruta.exists():
+        ruta = Path(__file__).resolve().parent / ruta
+    plano = leer_plano_original(ruta)
+    ruta_unity = ruta.with_name("mapa_banco_unity.json")
+    with ruta_unity.open(encoding="utf-8-sig") as archivo:
+        mapa = json.load(archivo)
+
+    # verificamos que las dimensiones coincidan con mesa
+    cuadricula = mapa["cuadricula"]
+    if (cuadricula["filas_interiores"], cuadricula["columnas_interiores"],
+        cuadricula["filas_totales"], cuadricula["columnas_totales"]) != (
+            FILAS_BANCO, COLUMNAS_BANCO, FILAS_BANCO + 2, COLUMNAS_BANCO + 2):
+        raise ValueError("Dimensiones del mapa incorrectas")
+
+    # verificamos que cada coordenada exista en el tablero
+    def celda(valor):
+        if (not isinstance(valor, list) or len(valor) != 2 or
+            any(type(n) is not int for n in valor) or
+            not (0 <= valor[0] <= FILAS_BANCO + 1 and
+                 0 <= valor[1] <= COLUMNAS_BANCO + 1)):
+            raise ValueError(f"Casilla invalida: {valor}")
+        return tuple(valor)
+
+    # verificamos que cada borde separe dos casillas vecinas
+    def linea(item):
+        a, b = celda(item["a"]), celda(item["b"])
+        if (abs(a[0] - b[0]) + abs(a[1] - b[1]) != 1 or
+            not (es_interior(a) or es_interior(b))):
+            raise ValueError(f"Borde invalido: {a} {b}")
+        return borde(a, b)
+
+    # guardamos los bordes permanentes y los elementos con id de unity
+    permanentes = [linea(item) for item in mapa["muros_permanentes"]]
+    destructibles = {linea(item): item["id"] for item in mapa["muros_destructibles"]}
+    puertas = {linea(item): item["id"] for item in mapa["puertas"]}
+    bombas = [{"id": item["id"], "casilla": celda(item["casilla"])}
+              for item in mapa["bombas_fijas"]]
+    todos = permanentes + list(destructibles) + list(puertas)
+    if len(todos) != len(set(todos)) or len(destructibles) != len(mapa["muros_destructibles"]) or len(puertas) != len(mapa["puertas"]):
+        raise ValueError("Existen bordes duplicados en el mapa")
+    for nombre, ids, cantidad in (
+        ("muros destructibles", list(destructibles.values()), 8),
+        ("puertas", list(puertas.values()), 4),
+        ("bombas", [item["id"] for item in bombas], 5)):
+        if sorted(ids) != list(range(cantidad)):
+            raise ValueError(f"IDs incorrectos en {nombre}: {ids}")
+    if any(not es_interior(item["casilla"]) for item in bombas):
+        raise ValueError("Hay bombas fuera del banco")
+
+    # conservamos los accesos exactos que tiene unity
+    accesos = {}
+    for item in mapa["entradas"]:
+        interior, exterior = celda(item["interior"]), celda(item["exterior"])
+        if (not es_interior(interior) or es_interior(exterior) or
+            abs(interior[0] - exterior[0]) + abs(interior[1] - exterior[1]) != 1 or
+            borde(interior, exterior) in todos or interior in accesos):
+            raise ValueError(f"Entrada invalida: {interior} {exterior}")
+        accesos[interior] = exterior
+    if not accesos:
+        raise ValueError("El banco no tiene entradas")
+
+    # comprobamos que todos los pasos entre el banco y la calle esten registrados
+    abiertos = set()
+    for f in range(1, FILAS_BANCO + 1):
+        for c in range(1, COLUMNAS_BANCO + 1):
+            for df, dc in DIRECCIONES:
+                vecina = (f + df, c + dc)
+                if not es_interior(vecina) and borde((f, c), vecina) not in todos:
+                    abiertos.add(((f, c), vecina))
+    if abiertos != set(accesos.items()):
+        raise ValueError("Los accesos no coinciden con los bordes exteriores")
+
+    # generamos los codigos de muros desde los bordes y no desde una copia escrita a mano
+    muros = set(permanentes) | set(destructibles)
+    plano["muros"] = []
+    for f in range(1, FILAS_BANCO + 1):
+        for c in range(1, COLUMNAS_BANCO + 1):
+            codigo = "".join("1" if borde((f, c), (f + df, c + dc)) in muros else "0"
+                             for df, dc in DIRECCIONES)
+            plano["muros"].append(((f, c), codigo))
+    plano["muros_permanentes"] = set(permanentes)
+    plano["ids_muros"] = destructibles
+    plano["ids_puertas"] = puertas
+    plano["puertas"] = list(puertas)
+    plano["entradas"] = list(accesos)
+    plano["accesos"] = accesos
+    plano["bombas_fijas"] = bombas
     return plano

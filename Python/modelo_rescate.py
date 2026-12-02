@@ -64,7 +64,7 @@ class BancoModel(Model):
         # ni perdidos
         self.perdidos = 0
         # ni daño al banco
-        self.dano_total = 0
+        self.dano_total = 0.0
         # aqui anotamos lo que pasa en cada turno para mandarselo a unity
         self.eventos_turno = []
 
@@ -86,6 +86,12 @@ class BancoModel(Model):
         # leemos el archivo del tablero del profe
         plano = leer_plano(ruta_plano)
         # y armamos el banco con lo que dice
+        # guardamos la clasificacion de los bordes y los ids del mapa de unity
+        self.muros_permanentes = plano["muros_permanentes"]
+        self.ids_muros = plano["ids_muros"]
+        self.ids_puertas = plano["ids_puertas"]
+        self.accesos = plano["accesos"]
+        self.bombas_fijas = plano["bombas_fijas"]
         self.armar_tablero(plano)
 
         # contamos cuantos rehenes vienen en el archivo
@@ -173,6 +179,9 @@ class BancoModel(Model):
 
     # esta funcion nos da la casilla de la calle que esta justo afuera de una entrada
     def casilla_de_calle(self, entrada):
+        # usamos el acceso exacto del mapa de unity
+        if entrada in self.accesos:
+            return self.accesos[entrada]
         # sacamos la fila y la columna de la entrada
         (fila, col) = entrada
         # si la entrada esta en la fila de hasta arriba
@@ -201,6 +210,10 @@ class BancoModel(Model):
     def muro_intacto(self, linea):
         # hay muro y tiene menos de 2 de daño porque con 2 ya esta destruido
         return linea in self.muros and self.muros[linea] < 2
+
+    # esta funcion nos dice si el muro puede recibir daño
+    def muro_destructible(self, linea):
+        return linea in self.ids_muros and self.muro_intacto(linea)
 
     # esta funcion nos dice si no se puede pasar por una linea
     def bloqueado(self, linea):
@@ -310,12 +323,17 @@ class BancoModel(Model):
 
     # esta funcion le pega a un muro
     def danar_muro(self, linea):
-        # si el muro sigue en pie
-        if self.muro_intacto(linea):
+        # si el muro es destructible y sigue en pie
+        # entonces le podemos hacer daño
+        if self.muro_destructible(linea):
             # le sumamos un daño al muro
             self.muros[linea] += 1
-            # y uno al daño total del banco
-            self.dano_total += 1
+            # contamos los impactos acumulados en los muros destructibles
+            impactos = sum(self.muros[borde_muro] for borde_muro in self.ids_muros)
+            # repartimos el limite de dano entre los dos impactos de cada muro
+            impactos_maximos = 2 * len(self.ids_muros)
+            # calculamos el dano sin acumular errores de redondeo
+            self.dano_total = LIMITE_DANO * impactos / impactos_maximos
 
     # ----- 5 reglas de como avanza el gas -----
 
@@ -595,7 +613,9 @@ class BancoModel(Model):
             ambulancias.append({"fila": s[0], "col": s[1]})
         # regresamos el tamaño las entradas y las ambulancias
         return {"filas": FILAS_TOTALES, "columnas": COLUMNAS_TOTALES,
-                "entradas": entradas, "ambulancias": ambulancias}
+                "entradas": entradas, "ambulancias": ambulancias,
+                "bombasFijas": [{"id": b["id"], "fila": b["casilla"][0],
+                                  "col": b["casilla"][1]} for b in self.bombas_fijas]}
 
     # esta funcion arma como va la partida en este turno
     # lo que hay abajo de un punto de interes sin descubrir nunca se manda para no hacer trampa
@@ -635,17 +655,21 @@ class BancoModel(Model):
         # revisamos cada muro
         for ((a, b), dano) in self.muros.items():
             # lo guardamos con sus dos casillas y su daño
-            muros.append({"f1": a[0], "c1": a[1], "f2": b[0], "c2": b[1], "dano": dano})
+            muros.append({"f1": a[0], "c1": a[1], "f2": b[0], "c2": b[1], "dano": dano,
+                          "id": self.ids_muros.get((a, b), -1),
+                          "destructible": (a, b) in self.ids_muros})
         # aqui guardamos las puertas
         puertas = []
         # revisamos cada puerta
         for ((a, b), estado) in self.puertas.items():
             # la guardamos con sus dos casillas y como esta
-            puertas.append({"f1": a[0], "c1": a[1], "f2": b[0], "c2": b[1], "estado": estado})
+            puertas.append({"f1": a[0], "c1": a[1], "f2": b[0], "c2": b[1], "estado": estado,
+                            "id": self.ids_puertas[(a, b)]})
         # regresamos todo junto
         return {"turno": self.turno, "version": self.version,
                 "terminado": self.terminado, "resultado": self.resultado,
                 "rescatados": self.rescatados, "perdidos": self.perdidos,
-                "dano": self.dano_total, "pdiEnBolsa": len(self.bolsa_pdi),
+                "dano": int(self.dano_total), "danoExacto": self.dano_total,
+                "pdiEnBolsa": len(self.bolsa_pdi),
                 "oficiales": oficiales, "gas": gas, "pdi": pdi,
                 "muros": muros, "puertas": puertas, "eventos": self.eventos_turno}
