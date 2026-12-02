@@ -36,6 +36,12 @@ from plano_banco import borde, es_interior, leer_plano
 # traemos al policia
 from oficial_rescate import Oficial
 
+# traemos la memoria compartida de la estrategia coordinada
+from memoria_rescate import MemoriaCompartida
+
+# traemos la actualizacion de las coaliciones
+from coordinacion_rescate import coordinar
+
 
 # esta funcion cuenta cuantas casillas tienen gas toxico para el DataCollector
 def contar_casillas_toxicas(model):
@@ -124,6 +130,13 @@ class BancoModel(Model):
             self.grid.place_agent(oficial, self.salidas_calle[i % len(self.salidas_calle)])
         # guardamos a los policias en una lista para que siempre jueguen en el mismo orden
         self.oficiales = list(self.agents)
+
+        # la estrategia aleatoria no usa memoria ni subastas
+        self.memoria = None
+        if self.estrategia == "coordinada":
+            # creamos la memoria y asignamos los primeros puntos de interes
+            self.memoria = MemoriaCompartida(self)
+            coordinar(self)
 
         # el DataCollector guarda los datos de cada paso para hacer las graficas
         self.datacollector = DataCollector(
@@ -574,6 +587,9 @@ class BancoModel(Model):
         self.eventos_turno = []
         # escogemos al policia que le toca en orden
         oficial = self.oficiales[self.turno % TOTAL_OFICIALES]
+        # antes de actuar actualizamos las asignaciones de la estrategia coordinada
+        if self.memoria is not None:
+            coordinar(self)
         # 1 el policia juega su turno
         oficial.step()
         # revisamos si ya ganaron o perdieron
@@ -588,6 +604,12 @@ class BancoModel(Model):
             self.reponer_pdi()
             # 5 revisamos otra vez si ganaron o perdieron
             self.revisar_fin()
+        # registramos las visitas y los cambios de los puntos de interes
+        if self.memoria is not None:
+            if self.terminado:
+                self.memoria.sincronizar()
+            else:
+                coordinar(self)
         # sumamos un turno
         self.turno += 1
         # sumamos una version para unity
@@ -627,7 +649,8 @@ class BancoModel(Model):
             # guardamos su numero color casilla puntos y si carga a alguien
             oficiales.append({"id": oficial.unique_id, "color": oficial.color,
                               "fila": int(oficial.pos[0]), "col": int(oficial.pos[1]),
-                              "pa": int(oficial.pa_guardados), "llevaRehen": oficial.lleva_rehen})
+                              "pa": int(oficial.pa_guardados), "llevaRehen": oficial.lleva_rehen,
+                              "rol": self.memoria.roles[oficial.unique_id] if self.memoria is not None else "aleatorio"})
         # aqui guardamos las casillas con gas
         gas = []
         # revisamos cada fila

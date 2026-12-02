@@ -29,6 +29,9 @@ from rescate_constantes import PA_POR_TURNO, PA_MAXIMOS_GUARDADOS, LIMPIO, NUBE,
 # traemos las funciones del tablero para saber donde hay muros y si una casilla es de la calle
 from plano_banco import borde, es_interior
 
+# traemos las prioridades de la estrategia coordinada
+from coordinacion_rescate import turno_coordinado
+
 
 # esta es la clase del policia
 class Oficial(Agent):
@@ -247,7 +250,9 @@ class Oficial(Agent):
         if self.model.estrategia == "aleatoria":
             # juega al azar
             self.turno_aleatorio()
-        # aqui despues vamos a poner la estrategia mejorada
+        # si la estrategia es la coordinada usamos las prioridades de su equipo
+        elif self.model.estrategia == "coordinada":
+            turno_coordinado(self)
 
         # los puntos que no uso los guarda pero maximo 4
         self.pa_guardados = min(self.pa, PA_MAXIMOS_GUARDADOS)
