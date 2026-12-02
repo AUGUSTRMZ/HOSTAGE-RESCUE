@@ -13,7 +13,7 @@ Pedro Oscar Pérez Murueta
 
 Integrantes:
 Laura Cintora Cendejas | A01712379
-César Augusto Ramirez 
+César Augusto Ramirez | A01712439
 
 Rescate de rehenes
 
