@@ -177,4 +177,35 @@ public class DoorController : MonoBehaviour
             SetState(DoorState.Destroyed);
         }
     }
+
+    // funcion para restaurar la puerta al iniciar otra partida
+    [ContextMenu("Reiniciar puerta")]
+    public void ResetDoor()
+    {
+        // si no estamos ejecutando el juego
+        if (!Application.isPlaying)
+        {
+            // entonces detenemos la funcion
+            return;
+        }
+
+        // si faltan los componentes de la puerta
+        if (hinge == null || doorModel == null)
+        {
+            // entonces detenemos la funcion
+            return;
+        }
+
+        // regresamos la puerta al estado cerrado
+        state = DoorState.Closed;
+
+        // mostramos nuevamente el modelo de la puerta
+        doorModel.SetActive(true);
+
+        // recuperamos la rotacion original
+        targetRotation = closedRotation;
+
+        // colocamos la bisagra en su rotacion original
+        hinge.localRotation = closedRotation;
+    }
 }

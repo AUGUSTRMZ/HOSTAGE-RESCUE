@@ -1,0 +1,683 @@
+{
+  "fuente": "HOSTAGE-RESCUE-main(1).zip / Banco_SWAT_TACTICO_6x8.unity",
+  "estado": "mapeo provisional de cuatro puertas pendiente de confirmar IDs 0 a 3 y verificar visualmente",
+  "cuadricula": {
+    "filas_interiores": 6,
+    "columnas_interiores": 8,
+    "filas_totales": 8,
+    "columnas_totales": 10,
+    "origen_xyz": [
+      2.49,
+      -0.06,
+      27.31
+    ],
+    "tamano_casilla_xz": [
+      5,
+      5
+    ]
+  },
+  "muros_permanentes": [
+    {
+      "objeto": "Wall_North (1)",
+      "a": [
+        0,
+        1
+      ],
+      "b": [
+        1,
+        1
+      ]
+    },
+    {
+      "objeto": "Wall_North",
+      "a": [
+        0,
+        3
+      ],
+      "b": [
+        1,
+        3
+      ]
+    },
+    {
+      "objeto": "Wall_North",
+      "a": [
+        0,
+        4
+      ],
+      "b": [
+        1,
+        4
+      ]
+    },
+    {
+      "objeto": "Wall_North",
+      "a": [
+        0,
+        5
+      ],
+      "b": [
+        1,
+        5
+      ]
+    },
+    {
+      "objeto": "Wall_North",
+      "a": [
+        0,
+        6
+      ],
+      "b": [
+        1,
+        6
+      ]
+    },
+    {
+      "objeto": "Wall_North",
+      "a": [
+        0,
+        7
+      ],
+      "b": [
+        1,
+        7
+      ]
+    },
+    {
+      "objeto": "Wall_North",
+      "a": [
+        0,
+        8
+      ],
+      "b": [
+        1,
+        8
+      ]
+    },
+    {
+      "objeto": "Wall_West",
+      "a": [
+        1,
+        0
+      ],
+      "b": [
+        1,
+        1
+      ]
+    },
+    {
+      "objeto": "Wall_West",
+      "a": [
+        2,
+        0
+      ],
+      "b": [
+        2,
+        1
+      ]
+    },
+    {
+      "objeto": "Wall_West",
+      "a": [
+        3,
+        0
+      ],
+      "b": [
+        3,
+        1
+      ]
+    },
+    {
+      "objeto": "Wall_West",
+      "a": [
+        4,
+        0
+      ],
+      "b": [
+        4,
+        1
+      ]
+    },
+    {
+      "objeto": "Wall_West (1)",
+      "a": [
+        6,
+        0
+      ],
+      "b": [
+        6,
+        1
+      ]
+    },
+    {
+      "objeto": "Wall_East",
+      "a": [
+        1,
+        8
+      ],
+      "b": [
+        1,
+        9
+      ]
+    },
+    {
+      "objeto": "Wall_East (1)",
+      "a": [
+        3,
+        8
+      ],
+      "b": [
+        3,
+        9
+      ]
+    },
+    {
+      "objeto": "Wall_East (1)",
+      "a": [
+        4,
+        8
+      ],
+      "b": [
+        4,
+        9
+      ]
+    },
+    {
+      "objeto": "Wall_East (1)",
+      "a": [
+        5,
+        8
+      ],
+      "b": [
+        5,
+        9
+      ]
+    },
+    {
+      "objeto": "Wall_East (1)",
+      "a": [
+        6,
+        8
+      ],
+      "b": [
+        6,
+        9
+      ]
+    },
+    {
+      "objeto": "Wall_South_Left",
+      "a": [
+        6,
+        1
+      ],
+      "b": [
+        7,
+        1
+      ]
+    },
+    {
+      "objeto": "Wall_South_Left",
+      "a": [
+        6,
+        2
+      ],
+      "b": [
+        7,
+        2
+      ]
+    },
+    {
+      "objeto": "Wall_South_Left",
+      "a": [
+        6,
+        3
+      ],
+      "b": [
+        7,
+        3
+      ]
+    },
+    {
+      "objeto": "Wall_South_Right",
+      "a": [
+        6,
+        4
+      ],
+      "b": [
+        7,
+        4
+      ]
+    },
+    {
+      "objeto": "Wall_South_Right",
+      "a": [
+        6,
+        5
+      ],
+      "b": [
+        7,
+        5
+      ]
+    },
+    {
+      "objeto": "Wall_South_Right",
+      "a": [
+        6,
+        6
+      ],
+      "b": [
+        7,
+        6
+      ]
+    },
+    {
+      "objeto": "Wall_South_Right",
+      "a": [
+        6,
+        7
+      ],
+      "b": [
+        7,
+        7
+      ]
+    },
+    {
+      "objeto": "Wall_South_Right",
+      "a": [
+        6,
+        8
+      ],
+      "b": [
+        7,
+        8
+      ]
+    },
+    {
+      "objeto": "H_10_left_B",
+      "a": [
+        4,
+        2
+      ],
+      "b": [
+        5,
+        2
+      ]
+    },
+    {
+      "objeto": "H_10_mid_A",
+      "a": [
+        4,
+        3
+      ],
+      "b": [
+        5,
+        3
+      ]
+    },
+    {
+      "objeto": "H_10_mid_A",
+      "a": [
+        4,
+        4
+      ],
+      "b": [
+        5,
+        4
+      ]
+    },
+    {
+      "objeto": "H_10_right_A",
+      "a": [
+        4,
+        7
+      ],
+      "b": [
+        5,
+        7
+      ]
+    },
+    {
+      "objeto": "H_20_mid_A",
+      "a": [
+        2,
+        3
+      ],
+      "b": [
+        3,
+        3
+      ]
+    },
+    {
+      "objeto": "H_20_mid_A",
+      "a": [
+        2,
+        4
+      ],
+      "b": [
+        3,
+        4
+      ]
+    },
+    {
+      "objeto": "H_20_right_A",
+      "a": [
+        2,
+        7
+      ],
+      "b": [
+        3,
+        7
+      ]
+    },
+    {
+      "objeto": "V_10_bot_B",
+      "a": [
+        5,
+        2
+      ],
+      "b": [
+        5,
+        3
+      ]
+    }
+  ],
+  "muros_destructibles": [
+    {
+      "id": 0,
+      "objeto": "MuroDestructible01",
+      "a": [
+        4,
+        6
+      ],
+      "b": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": 1,
+      "objeto": "MuroDestructible02",
+      "a": [
+        4,
+        2
+      ],
+      "b": [
+        4,
+        3
+      ]
+    },
+    {
+      "id": 2,
+      "objeto": "MuroDestructible03",
+      "a": [
+        2,
+        2
+      ],
+      "b": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": 3,
+      "objeto": "MuroDestructible04",
+      "a": [
+        1,
+        6
+      ],
+      "b": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": 4,
+      "objeto": "MuroDestructible05",
+      "a": [
+        2,
+        6
+      ],
+      "b": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": 5,
+      "objeto": "MuroDestructible06",
+      "a": [
+        2,
+        2
+      ],
+      "b": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": 6,
+      "objeto": "MuroDestructible07",
+      "a": [
+        6,
+        6
+      ],
+      "b": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": 7,
+      "objeto": "MuroDestructible08",
+      "a": [
+        4,
+        6
+      ],
+      "b": [
+        4,
+        7
+      ]
+    }
+  ],
+  "puertas": [
+    {
+      "id": 0,
+      "objeto": "Puerta01",
+      "a": [
+        4,
+        1
+      ],
+      "b": [
+        5,
+        1
+      ]
+    },
+    {
+      "id": 1,
+      "objeto": "Puerta02",
+      "a": [
+        4,
+        5
+      ],
+      "b": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": 2,
+      "objeto": "Puerta03",
+      "a": [
+        4,
+        8
+      ],
+      "b": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": 3,
+      "objeto": "Puerta04",
+      "a": [
+        2,
+        8
+      ],
+      "b": [
+        3,
+        8
+      ]
+    }
+  ],
+  "bombas_fijas": [
+    {
+      "id": 0,
+      "objeto": "Bomba01",
+      "casilla": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": 1,
+      "objeto": "Bomba01 (1)",
+      "casilla": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": 2,
+      "objeto": "Bomba01 (2)",
+      "casilla": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": 3,
+      "objeto": "Bomba01 (3)",
+      "casilla": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": 4,
+      "objeto": "Bomba01 (4)",
+      "casilla": [
+        2,
+        6
+      ]
+    }
+  ],
+  "entradas": [
+    {
+      "interior": [
+        1,
+        2
+      ],
+      "exterior": [
+        0,
+        2
+      ]
+    },
+    {
+      "interior": [
+        5,
+        1
+      ],
+      "exterior": [
+        5,
+        0
+      ]
+    },
+    {
+      "interior": [
+        2,
+        8
+      ],
+      "exterior": [
+        2,
+        9
+      ]
+    }
+  ],
+  "posiciones_policias_escena": [
+    {
+      "id": 0,
+      "color": "Azul",
+      "casilla": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": 1,
+      "color": "Rojo",
+      "casilla": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": 2,
+      "color": "Verde",
+      "casilla": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": 3,
+      "color": "Amarillo",
+      "casilla": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": 4,
+      "color": "Naranja",
+      "casilla": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": 5,
+      "color": "Morado",
+      "casilla": [
+        0,
+        6
+      ]
+    }
+  ],
+  "camioneta": {
+    "posicion_xyz": [
+      42.66,
+      0,
+      34.06
+    ],
+    "casilla_pivote": [
+      0,
+      9
+    ],
+    "nota": "ubicacion visual no equivale a regla de recuperacion"
+  },
+  "codigos_muros_con_puertas_cerradas": [
+    "1100 0000 1000 1000 1000 1001 1100 1001",
+    "0100 0011 0110 0010 0000 0010 0010 0010",
+    "0100 1000 1000 1000 0000 1000 1000 1001",
+    "0110 0011 0110 0010 0010 0011 0110 0011",
+    "1000 1001 1100 1000 1000 1000 1000 1001",
+    "0110 0010 0010 0010 0010 0011 0110 0011"
+  ],
+  "notas": [
+    "V_10_mid_B sigue en ZIP pero se excluye por instruccion del usuario",
+    "bombas mapeadas por pivote sin asignar reglas de detonacion",
+    "Mesa mantiene la autoridad del estado y posiciones iniciales",
+    "este archivo no sustituye final.txt ni modifica el lector",
+    "escena local reportada con cuatro puertas; se excluye provisionalmente Puerta05 ID 4 suponiendo que el borde (2,5)-(3,5) queda libre"
+  ]
+}

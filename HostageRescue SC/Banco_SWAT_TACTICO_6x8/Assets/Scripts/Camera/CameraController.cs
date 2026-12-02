@@ -30,7 +30,7 @@ public class CameraController : MonoBehaviour
     [Header("Vista")]
 
     // distancia entre la camara y el banco
-    public float distance = 45f;
+    public float distance = 50f;
 
     // distancia minima permitida
     public float minDistance = 10f;
@@ -39,10 +39,13 @@ public class CameraController : MonoBehaviour
     public float maxDistance = 80f;
 
     // inclinacion de la camara
-    public float pitch = 55f;
+    public float pitch = 70f;
 
     // rotacion horizontal de la camara
-    public float yaw = 0f;
+    public float yaw = 180f;
+
+    // componente de la camara
+    private Camera cameraComponent;
 
     // posicion hacia donde mira la camara
     private Vector3 focusPoint;
@@ -62,6 +65,9 @@ public class CameraController : MonoBehaviour
     // funcion que se ejecuta al iniciar el juego
     private void Start()
     {
+        // obtenemos el componente de la camara
+        cameraComponent = GetComponent<Camera>();
+
         // si tenemos un centro asignado
         if (target != null)
         {
@@ -135,7 +141,12 @@ public class CameraController : MonoBehaviour
 
             // si presionamos la tecla r
             if (keyboard.rKey.wasPressedThisFrame)
+            {
+                // entonces recuperamos la vista inicial
                 ResetCamera();
+
+                return;
+            }
         }
 
         // si tenemos un mouse disponible
@@ -164,7 +175,12 @@ public class CameraController : MonoBehaviour
 
         // si presionamos la tecla r
         if (Input.GetKeyDown(KeyCode.R))
+        {
+            // entonces recuperamos la vista inicial
             ResetCamera();
+
+            return;
+        }
 
         // obtenemos el movimiento de la rueda
         scroll = Input.mouseScrollDelta.y;
@@ -217,6 +233,14 @@ public class CameraController : MonoBehaviour
 
         // aplicamos la rotacion de la camara
         transform.rotation = cameraRotation;
+
+        // si utilizamos una camara ortografica
+        if (cameraComponent != null &&
+            cameraComponent.orthographic)
+        {
+            // entonces ajustamos el tamaño de la vista
+            cameraComponent.orthographicSize = distance * 0.5f;
+        }
     }
 
     // funcion para recuperar la vista inicial
