@@ -18,3 +18,7 @@
 *.tmp
 *.pidb
 *.booproj
+
+.DS_Store
+__MACOSX/
+._*
