@@ -8,8 +8,8 @@
 # los 4 numeros son arriba izquierda abajo y derecha y el 1 quiere decir que si hay muro
 # 3 renglones de puntos de interes con fila columna y v si es rehen o f si es falsa alarma
 # 10 renglones de casillas que empiezan con gas toxico que en flash point es el fuego
-# 8 renglones de puertas con fila1 columna1 fila2 columna2 porque cada puerta esta entre dos casillas
-# 4 renglones de entradas al banco con fila y columna
+# los renglones de cuatro numeros son puertas entre dos casillas
+# los renglones de dos numeros al final son entradas al banco
 
 # traemos el tamaño del banco de nuestro archivo de constantes
 import json
@@ -42,11 +42,11 @@ def leer_plano_original(ruta):
     # aqui vamos a guardar los renglones del archivo
     lineas = []
     # abrimos el archivo
-    archivo = open(ruta)
+    archivo = open(ruta, encoding="utf-8-sig")
     # leemos renglon por renglon
     for linea in archivo:
         # si el renglon no esta vacio
-        if linea.strip() != "":
+        if linea.strip() and not linea.strip().startswith(("#", "(")):
             # lo partimos por espacios y lo guardamos
             lineas.append(linea.split())
     # cerramos el archivo porque ya no lo ocupamos
@@ -55,9 +55,18 @@ def leer_plano_original(ruta):
     # aqui vamos a ir acomodando cada cosa del tablero
     plano = {"muros": [], "pdi": [], "gas": [], "puertas": [], "entradas": []}
 
+    # comprobamos que el archivo tenga las casillas los pdi y el gas inicial
+    if len(lineas) < FILAS_BANCO + 3 + 10:
+        raise ValueError("El archivo del tablero esta incompleto")
+
     # los primeros 6 renglones son los muros de cada casilla
     for fila in range(FILAS_BANCO):
         # y cada renglon tiene 8 codigos uno por columna
+        if len(lineas[fila]) != COLUMNAS_BANCO or any(
+            len(codigo) != 4 or any(n not in "01" for n in codigo)
+            for codigo in lineas[fila]
+        ):
+            raise ValueError(f"Codigos de muros invalidos en fila {fila + 1}")
         for col in range(COLUMNAS_BANCO):
             # guardamos la casilla con su codigo y le sumamos 1 porque el archivo empieza en 1
             plano["muros"].append(((fila + 1, col + 1), lineas[fila][col]))
@@ -68,6 +77,8 @@ def leer_plano_original(ruta):
     for i in range(3):
         # sacamos la fila la columna y si es rehen o falsa alarma
         f, c, tipo = lineas[renglon + i]
+        if tipo not in ("v", "f") or not es_interior((int(f), int(c))):
+            raise ValueError("Punto de interes invalido")
         # si dice v es un rehen
         if tipo == "v":
             # lo guardamos como rehen
@@ -84,121 +95,116 @@ def leer_plano_original(ruta):
         # sacamos la fila y la columna
         f, c = lineas[renglon + i]
         # y la guardamos
+        if not es_interior((int(f), int(c))):
+            raise ValueError("Gas fuera del banco")
         plano["gas"].append((int(f), int(c)))
     # nos brincamos esos 10 renglones
     renglon += 10
 
-    # luego siguen las 8 puertas
-    for i in range(8):
-        # sacamos las dos casillas que separa la puerta
-        f1, c1, f2, c2 = lineas[renglon + i]
-        # y las guardamos juntas
-        plano["puertas"].append(((int(f1), int(c1)), (int(f2), int(c2))))
-    # nos brincamos esos 8 renglones
-    renglon += 8
+    # leemos las puertas y entradas sin exigir cantidades fijas
+    leyendo_entradas = False
+    for datos in lineas[renglon:]:
+        if len(datos) == 4 and not leyendo_entradas:
+            f1, c1, f2, c2 = map(int, datos)
+            a, b = (f1, c1), (f2, c2)
+            if (not es_interior(a) or not es_interior(b) or
+                abs(f1 - f2) + abs(c1 - c2) != 1):
+                raise ValueError("Puerta invalida")
+            plano["puertas"].append(borde(a, b))
+        elif len(datos) == 2:
+            leyendo_entradas = True
+            f, c = map(int, datos)
+            if not es_interior((f, c)) or not (
+                f in (1, FILAS_BANCO) or c in (1, COLUMNAS_BANCO)
+            ):
+                raise ValueError("Entrada fuera del perimetro")
+            plano["entradas"].append((f, c))
+        else:
+            raise ValueError("Renglon de puerta o entrada invalido")
+    if not plano["entradas"]:
+        raise ValueError("El banco no tiene entradas")
+    for nombre in ("puertas", "entradas", "gas"):
+        if len(set(plano[nombre])) != len(plano[nombre]):
+            raise ValueError(f"Datos repetidos en {nombre}")
+    if len({casilla for casilla, _ in plano["pdi"]}) != len(plano["pdi"]):
+        raise ValueError("Puntos de interes repetidos")
 
-    # al final siguen las 4 entradas al banco
-    for i in range(4):
-        # sacamos la fila y la columna
-        f, c = lineas[renglon + i]
-        # y la guardamos
-        plano["entradas"].append((int(f), int(c)))
-
-    # si el archivo trae algo mas al final como el comentario que trae el del profe no lo leemos
     # regresamos todo el tablero ya acomodado
     return plano
 
 
-# leemos el mapa de unity y conservamos los puntos de interes y el gas inicial del profe
-# el archivo original no se modifica
+# leemos la geometria del txt y usamos el json solo para identificar objetos de unity
+# si el tablero es diferente se puede simular en mesa sin usar la escena fija
 
 def leer_plano(ruta):
     ruta = Path(ruta)
     if not ruta.is_absolute() and not ruta.exists():
         ruta = Path(__file__).resolve().parent / ruta
     plano = leer_plano_original(ruta)
+
+    # convertimos los codigos del txt en bordes del tablero
+    muros = set()
+    for (f, c), codigo in plano["muros"]:
+        for i, (df, dc) in enumerate(DIRECCIONES):
+            if codigo[i] == "1":
+                muros.add(borde((f, c), (f + df, c + dc)))
+
+    # las puertas del txt sustituyen los muros que esten en esos bordes
+    muros.difference_update(plano["puertas"])
+
+    # calculamos los accesos con las coordenadas que vienen en el txt
+    accesos = {}
+    for f, c in plano["entradas"]:
+        # conservamos el orden de preferencia del lector original en las esquinas
+        if f == 1:
+            exterior = (0, c)
+        elif f == FILAS_BANCO:
+            exterior = (FILAS_BANCO + 1, c)
+        elif c == 1:
+            exterior = (f, 0)
+        else:
+            exterior = (f, COLUMNAS_BANCO + 1)
+        accesos[(f, c)] = exterior
+        muros.discard(borde((f, c), exterior))
+    plano["accesos"] = accesos
+
+    # un tablero sin metadatos usa muros destructibles como el modelo original
+    # mantenemos el limite de dano y su calculo actual en el modelo
+    plano["muros_permanentes"] = set()
+    plano["ids_muros"] = {linea: i for i, linea in enumerate(sorted(muros))}
+    plano["ids_puertas"] = {linea: i for i, linea in enumerate(plano["puertas"])}
+    plano["bombas_fijas"] = []
+
+    # el json es opcional y no puede sustituir la geometria del archivo de texto
     ruta_unity = ruta.with_name("mapa_banco_unity.json")
+    if not ruta_unity.exists():
+        return plano
     with ruta_unity.open(encoding="utf-8-sig") as archivo:
         mapa = json.load(archivo)
 
-    # verificamos que las dimensiones coincidan con mesa
-    cuadricula = mapa["cuadricula"]
-    if (cuadricula["filas_interiores"], cuadricula["columnas_interiores"],
-        cuadricula["filas_totales"], cuadricula["columnas_totales"]) != (
-            FILAS_BANCO, COLUMNAS_BANCO, FILAS_BANCO + 2, COLUMNAS_BANCO + 2):
-        raise ValueError("Dimensiones del mapa incorrectas")
-
-    # verificamos que cada coordenada exista en el tablero
-    def celda(valor):
-        if (not isinstance(valor, list) or len(valor) != 2 or
-            any(type(n) is not int for n in valor) or
-            not (0 <= valor[0] <= FILAS_BANCO + 1 and
-                 0 <= valor[1] <= COLUMNAS_BANCO + 1)):
-            raise ValueError(f"Casilla invalida: {valor}")
-        return tuple(valor)
-
-    # verificamos que cada borde separe dos casillas vecinas
     def linea(item):
-        a, b = celda(item["a"]), celda(item["b"])
-        if (abs(a[0] - b[0]) + abs(a[1] - b[1]) != 1 or
-            not (es_interior(a) or es_interior(b))):
-            raise ValueError(f"Borde invalido: {a} {b}")
-        return borde(a, b)
+        return borde(tuple(item["a"]), tuple(item["b"]))
 
-    # guardamos los bordes permanentes y los elementos con id de unity
-    permanentes = [linea(item) for item in mapa["muros_permanentes"]]
+    permanentes = {linea(item) for item in mapa["muros_permanentes"]}
     destructibles = {linea(item): item["id"] for item in mapa["muros_destructibles"]}
     puertas = {linea(item): item["id"] for item in mapa["puertas"]}
-    bombas = [{"id": item["id"], "casilla": celda(item["casilla"])}
-              for item in mapa["bombas_fijas"]]
-    todos = permanentes + list(destructibles) + list(puertas)
-    if len(todos) != len(set(todos)) or len(destructibles) != len(mapa["muros_destructibles"]) or len(puertas) != len(mapa["puertas"]):
-        raise ValueError("Existen bordes duplicados en el mapa")
-    for nombre, ids, cantidad in (
-        ("muros destructibles", list(destructibles.values()), 8),
-        ("puertas", list(puertas.values()), 4),
-        ("bombas", [item["id"] for item in bombas], 5)):
-        if sorted(ids) != list(range(cantidad)):
-            raise ValueError(f"IDs incorrectos en {nombre}: {ids}")
-    if any(not es_interior(item["casilla"]) for item in bombas):
-        raise ValueError("Hay bombas fuera del banco")
+    accesos_unity = {tuple(item["interior"]): tuple(item["exterior"])
+                     for item in mapa["entradas"]}
 
-    # conservamos los accesos exactos que tiene unity
-    accesos = {}
-    for item in mapa["entradas"]:
-        interior, exterior = celda(item["interior"]), celda(item["exterior"])
-        if (not es_interior(interior) or es_interior(exterior) or
-            abs(interior[0] - exterior[0]) + abs(interior[1] - exterior[1]) != 1 or
-            borde(interior, exterior) in todos or interior in accesos):
-            raise ValueError(f"Entrada invalida: {interior} {exterior}")
-        accesos[interior] = exterior
-    if not accesos:
-        raise ValueError("El banco no tiene entradas")
+    # solo aplicamos los metadatos si describen exactamente el tablero del txt
+    if (muros != permanentes | set(destructibles) or
+        set(plano["puertas"]) != set(puertas) or accesos != accesos_unity):
+        return plano
 
-    # comprobamos que todos los pasos entre el banco y la calle esten registrados
-    abiertos = set()
-    for f in range(1, FILAS_BANCO + 1):
-        for c in range(1, COLUMNAS_BANCO + 1):
-            for df, dc in DIRECCIONES:
-                vecina = (f + df, c + dc)
-                if not es_interior(vecina) and borde((f, c), vecina) not in todos:
-                    abiertos.add(((f, c), vecina))
-    if abiertos != set(accesos.items()):
-        raise ValueError("Los accesos no coinciden con los bordes exteriores")
+    if (permanentes & set(destructibles) or
+        sorted(destructibles.values()) != list(range(len(destructibles))) or
+        sorted(puertas.values()) != list(range(len(puertas)))):
+        raise ValueError("Metadatos de unity invalidos")
 
-    # generamos los codigos de muros desde los bordes y no desde una copia escrita a mano
-    muros = set(permanentes) | set(destructibles)
-    plano["muros"] = []
-    for f in range(1, FILAS_BANCO + 1):
-        for c in range(1, COLUMNAS_BANCO + 1):
-            codigo = "".join("1" if borde((f, c), (f + df, c + dc)) in muros else "0"
-                             for df, dc in DIRECCIONES)
-            plano["muros"].append(((f, c), codigo))
-    plano["muros_permanentes"] = set(permanentes)
+    # conservamos los identificadores y los tipos de muro de la escena fija
+    plano["muros_permanentes"] = permanentes
     plano["ids_muros"] = destructibles
     plano["ids_puertas"] = puertas
-    plano["puertas"] = list(puertas)
-    plano["entradas"] = list(accesos)
-    plano["accesos"] = accesos
-    plano["bombas_fijas"] = bombas
+    plano["bombas_fijas"] = [{"id": item["id"], "casilla": tuple(item["casilla"])}
+                            for item in mapa["bombas_fijas"]]
     return plano
